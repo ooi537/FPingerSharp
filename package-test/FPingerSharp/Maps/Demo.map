@@ -1,0 +1,440 @@
+[Device0]
+ Name=Server
+ Left=227
+ Top=167
+ Group=1
+ ID=0
+ Address=localhost
+ Image=Images\On\Server.gif
+ Hint=<b>Server</b>
+[Device1]
+ Name=WorkStation
+ Left=100
+ Top=293
+ Group=2
+ ID=1
+ Address=localhost
+ Image=Images\On\WorkStation.gif
+ Hint=<b>WorkStation</b>
+[Device10]
+ Name=PDA
+ Left=285
+ Top=452
+ Group=11
+ ID=10
+ Address=localhost
+ Image=Images\On\PDA.gif
+ Hint=<b>PDA</b>
+[Device11]
+ Left=174
+ Top=400
+ Group=12
+ ID=11
+ Address=localhost
+ Image=Images\On\SharedResource.gif
+ Hint=<b>Shared resource</b>
+ [Name]
+  Count=2
+  Item0=Shared
+  Item1=Resource
+[Device12]
+ Name=Folder
+ Left=231
+ Top=556
+ Group=13
+ ID=12
+ Address=localhost
+ Image=Images\On\Folder.gif
+ Hint=<b>Folder</b>
+[Device13]
+ Left=488
+ Top=229
+ Group=14
+ ID=13
+ Address=localhost
+ Image=Images\On\InternetShortcut.gif
+ Hint=<b>Internet shortcut</b>
+ [Name]
+  Count=2
+  Item0=Internet
+  Item1=Shortcut
+[Device14]
+ Name=Hub
+ Left=218
+ Top=247
+ Group=15
+ ID=14
+ Address=localhost
+ Binded=3;1;0;33;34;35;2;9;10
+ Image=Images\On\Hub.gif
+ Hint=<b>Hub</b>
+[Device15]
+ Name=Bridge
+ Left=923
+ Top=209
+ Group=16
+ ID=15
+ Address=localhost
+ Image=Images\On\Bridge.gif
+ Hint=<b>Bridge</b>
+[Device16]
+ Name=Multiplexer
+ Left=923
+ Top=109
+ Group=17
+ ID=16
+ Address=localhost
+ Image=Images\On\Multiplexer.gif
+ Hint=<b>Multiplexer</b>
+[Device17]
+ Name=Repeater
+ Left=932
+ Top=381
+ Group=18
+ ID=17
+ Address=localhost
+ Image=Images\On\Repeater.gif
+ Hint=<b>Repeater</b>
+[Device18]
+ Name=Firewall
+ Left=936
+ Top=314
+ Group=19
+ ID=18
+ Address=localhost
+ Image=Images\On\Firewall.gif
+ Hint=<b>Firewall</b>
+[Device19]
+ Left=923
+ Top=23
+ Group=20
+ ID=19
+ Address=localhost
+ Image=Images\On\MainFrame.gif
+ Hint=<b>Main frame</b>
+ [Name]
+  Count=2
+  Item0=Main
+  Item1=Frame
+[Device2]
+ Left=286
+ Top=328
+ Group=3
+ ID=2
+ Address=localhost
+ Image=Images\On\WorkStationSmall.gif
+ Hint=<b>Work Station (small)</b>
+ [Name]
+  Count=2
+  Item0=WorkStation
+  Item1=(small)
+[Device20]
+ Name=Modem
+ Left=339
+ Top=269
+ Group=21
+ ID=20
+ Address=localhost
+ Binded=3;30
+ Image=Images\On\Modem.gif
+ Hint=<b>Modem</b>
+[Device21]
+ Name=Card
+ Left=934
+ Top=427
+ Group=22
+ ID=21
+ Address=localhost
+ Image=Images\On\Card.gif
+ Hint=<b>Card</b>
+[Device22]
+ Name=Printer
+ Left=14
+ Top=542
+ Group=23
+ ID=22
+ Address=localhost
+ Binded=35
+ Image=Images\On\Printer.gif
+ Hint=<b>Printer</b>
+[Device23]
+ Name=Plotter
+ Left=86
+ Top=535
+ Group=24
+ ID=23
+ Address=localhost
+ Binded=35
+ Image=Images\On\Plotter.gif
+ Hint=<b>Plotter</b>
+[Device24]
+ Name=Scanner
+ Left=286
+ Top=544
+ Group=25
+ ID=24
+ Address=localhost
+ Binded=35
+ Image=Images\On\Scanner.gif
+ Hint=<b>Scanner</b>
+[Device25]
+ Name=Fax
+ Left=157
+ Top=546
+ Group=26
+ ID=25
+ Address=localhost
+ Binded=35
+ Image=Images\On\Fax.gif
+ Hint=<b>Fax</b>
+[Device26]
+ Name=Telephone
+ Left=360
+ Top=554
+ Group=27
+ ID=26
+ Address=localhost
+ Binded=35
+ Image=Images\On\Telephone.gif
+ Hint=<b>Telephone</b>
+[Device27]
+ Left=724
+ Top=51
+ Group=28
+ ID=27
+ Address=localhost
+ Image=Images\On\CommTower.gif
+ Hint=<b>Communication tower</b>
+ [Name]
+  Count=2
+  Item0=Communication
+  Item1=Tower
+[Device28]
+ Name=Satellite
+ Left=306
+ Top=3
+ Group=29
+ ID=28
+ Address=localhost
+ Image=Images\On\Satellite.gif
+ Hint=<b>Satellite</b>
+[Device29]
+ Left=259
+ Top=102
+ Group=30
+ ID=29
+ Address=localhost
+ Image=Images\On\SatelliteDish.gif
+ Hint=<b>Satellite dish</b>
+ [Name]
+  Count=2
+  Item0=Satellite
+  Item1=Dish
+[Device3]
+ Name=Computer
+ Left=278
+ Top=262
+ Group=4
+ ID=3
+ Address=localhost
+ Image=Images\On\Computer.gif
+ Hint=<b>Computer</b>
+[Device30]
+ Name=Network
+ Left=410
+ Top=352
+ Group=31
+ ID=30
+ Address=localhost
+ Image=Images\On\Network.gif
+ Hint=<b>Network</b>
+[Device31]
+ Name=City
+ Left=618
+ Top=98
+ Group=32
+ ID=31
+ Address=localhost
+ Image=Images\On\City.gif
+ Hint=<b>City</b>
+[Device32]
+ Name=Town
+ Left=802
+ Top=111
+ Group=33
+ ID=32
+ Address=localhost
+ Image=Images\On\Town.gif
+ Hint=<b>Town</b>
+[Device33]
+ Name=WorkStation
+ Left=100
+ Top=348
+ Group=2
+ ID=33
+ Address=localhost
+ Image=Images\On\WorkStation.gif
+ Hint=<b>WorkStation</b>
+[Device34]
+ Name=WorkStation
+ Left=100
+ Top=402
+ Group=2
+ ID=34
+ Address=localhost
+ Image=Images\On\WorkStation.gif
+ [Hint]
+  Count=7
+  Item0=<b>Friendly Software
+  Item1=
+  Item2=Home page: </b>http://localhost
+  Item3=
+  Item4=<b>EMail: </b>support@kilievich.com
+  Item5=
+  Item6=/ demonstration map /
+[Device35]
+ Name=WorkStation
+ Left=100
+ Top=457
+ Group=2
+ ID=35
+ Address=localhost
+ Image=Images\On\WorkStation.gif
+ Hint=<b>WorkStation</b>
+[Device36]
+ Name=Switch
+ Left=515
+ Top=402
+ Group=34
+ ID=36
+ Binded=4
+[Device4]
+ Name=Laptop
+ Left=577
+ Top=415
+ Group=5
+ ID=4
+ Address=localhost
+ Image=Images\On\Laptop.gif
+ Hint=<b>Laptop</b>
+[Device5]
+ Left=575
+ Top=147
+ Group=6
+ ID=5
+ Address=localhost
+ Image=Images\On\InternetServer.gif
+ Hint=<b>Internet server</b>
+ [Name]
+  Count=2
+  Item0=Internet
+  Item1=Server
+[Device6]
+ Left=530
+ Top=198
+ Group=7
+ ID=6
+ Address=localhost
+ Image=Images\On\MailServer.gif
+ Hint=<b>Mail server</b>
+ [Name]
+  Count=2
+  Item0=Mail
+  Item1=Server
+[Device7]
+ Name=Router
+ Left=923
+ Top=163
+ Group=8
+ ID=7
+ Address=localhost
+ Image=Images\On\Router.gif
+ Hint=<b>Router</b>
+[Device8]
+ Left=923
+ Top=255
+ Group=9
+ ID=8
+ Address=localhost
+ Image=Images\On\TerminalServer.gif
+ Hint=<b>Terminal Server</b>
+ [Name]
+  Count=2
+  Item0=Terminal
+  Item1=Server
+[Device9]
+ Name=Mini-computer
+ Left=282
+ Top=390
+ Group=10
+ ID=9
+ Address=localhost
+ Image=Images\On\MiniComputer.gif
+ Hint=<b>Mini-computer</b>
+[Label0]
+ Font=Times New Roman,24,B,0,clWhite,204
+ VAlign=0
+ Left=12
+ Top=15
+ BrushColor=$00AFAF61
+ Shadow=5
+ FrameColor=clBlack
+ Thickness=2
+ [Text]
+  Count=2
+  Item0=Demonstration 
+  Item1=map
+[Line0]
+ Color=$00FFFF80
+ Nodes=[345;59][297;107]
+[Line1]
+ Color=$0080FFFF
+ Nodes=[263;143][242;143][242;185]
+[Line10]
+ Color=$0080FFFF
+ Nodes=[251;572][123;479]
+[Line11]
+ Color=$0080FFFF
+ Nodes=[307;570][124;479]
+[Line12]
+ Color=$0080FFFF
+ Nodes=[375;569][122;473]
+[Line13]
+ Color=$00FFFF80
+ Nodes=[346;59][628;110]
+[Line14]
+ Color=$00FFFF80
+ Nodes=[648;109][740;63]
+[Line15]
+ Color=$00FFFF80
+ Nodes=[739;63][822;119]
+[Line16]
+ Color=$0080FFFF
+ Nodes=[512;243][594;161][639;129]
+[Line17]
+ Color=clLime
+ Nodes=[549;415][595;435]
+[Line2]
+ Color=clLime
+ Nodes=[241;207][241;259]
+[Line3]
+ Color=clLime
+ Nodes=[527;412][456;377][359;280][297;280]
+[Line4]
+ Color=clLime
+ Nodes=[298;477][298;284][255;261]
+[Line5]
+ Color=clLime
+ Nodes=[119;473][117;317][231;261]
+[Line6]
+ Color=clLime
+ Nodes=[179;422][120;422]
+[Line7]
+ Color=$0080FFFF
+ Nodes=[39;567][115;485]
+[Line8]
+ Color=$0080FFFF
+ Nodes=[113;546][119;482]
+[Line9]
+ Color=$0080FFFF
+ Nodes=[188;564][122;484]

@@ -1,0 +1,103 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+<h2>Scan Options</h2><HR>
+
+<h5>To configure the scan parameters, select "Scan Options" inthe "Scan" menu or click the "Options" button during the scan process.</h5>
+
+<TABLE width=100% cols=2>
+ <TR><TH COLSPAN=2 ALIGN=LEFT>You may configure the following parameters in the appeared dialog window:</TH></TR>
+ <TR><TH WIDTH=38></TH><TD>
+ <menu>
+   <LI><a href="#List">List of ports</a>
+   <LI><a href="#Add">Add</a>
+   <LI><a href="#Delete">Delete</a>
+   <LI><a href="#Name">Name</a>
+   <LI><a href="#Scan">Scan</a>
+   <LI><a href="#Port">Port</a>
+   <LI><a href="#Image">Associated image</a>
+   <LI><a href="#Command">Command for open</a>
+  </menu>
+ </TD></TR>
+</TABLE>
+
+<br><hr><br>
+ 
+<TABLE width=100%>
+
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="List"></a>List of ports</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   A list of ports you will scan.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Add"></a>Add</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   Add a new port.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Delete"></a>Delete</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   Delete an existing port.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Name"></a>Name</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   Port name (commentary).
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Scan"></a>Scan</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   Use this port for scanning.
+  </P><BR><BR>
+ </TD> 
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Port"></a>Port</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   TCP/IP port number for scanning.
+  </P><BR><BR>
+ </TD>  
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Image"></a>Associated image</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   Icon, associated with the port.
+  </P><BR><BR>
+ </TD>   
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Command"></a>Command for open</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   An external command for opening the current selected port.<br><br>
+   An external command may be launched by clicking the found network service.<br><br>
+   You may use the following keys:<br>
+   <menu>
+     <LI>%Address - for the automatical device address insertion;
+     <LI>%IP - for the automatical device IP-address insertion;
+     <LI>%Port - for the automatical port number insertion;
+   </menu>
+   
+   For example:<br>
+   <menu>
+     <LI>ftp://%Address
+     <LI>http://%Address
+   </menu>
+   
+  </P><BR>
+ </TD>    
+ 
+ 
+</TABLE>
+</BODY>
+</HTML>

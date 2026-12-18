@@ -1,0 +1,189 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+  <h2>Inventory</h2><HR>
+ 
+  <h5>Inventory allows:</h5>
+  <UL>
+    <LI> <a href="#Collect">Automatically collect information </a> about hardware and software of all the computers on your network</a>;
+    <LI> <a href="#View">Display this information in the convenient form;
+    <LI> <a href="#History">Log all the changes' history</a>;
+    <LI> <a href="#EMail">Notify about changes via e-mail</a>; for example, if a sound card disappears on any computer or some games are installed, you will be notified about this;
+    <LI> <a href="#Reports">Create various reports</a>;
+    <LI> <a href="#Additional">Add your own information to the collected</a> (define serial numbers, for example) -
+         additional parameters list is configurable and is unlimited;
+    <LI> <a href="#Users">Assign users to the computers</a>;
+    <LI> <a href="#Journals">Keep track of repairs, upgrades etc.</a>;
+    <LI> <a href="#ExportWeb">Export the information to your Web site</a>;
+    <LI> <a href="#Export">Export the information to a text file</a>;
+    <LI> <a href="InventorySQL.htm">Export the information to the SQL file</a>;
+    <LI> <a href="InventoryADO.htm">Export the information to any database</a> for its further analysis;
+    <LI> <a href="#ExportTab">Export the information to text files with tabulator separators</a>;
+    <LI> <a href="InventoryControl.htm">Control the inventory process</a>;
+    <LI> <a href="InventorySW.htm">Watch for the installation of the software, undesirable in your company</a>;
+    <LI> <a href="#Sort">Sort computers</a> by name, information collect date, CPU speed;
+    <LI> <a href="InventoryImport.htm">Collect inventory from other computers, not on the network</a>.
+  </UL>
+ 
+<TABLE width=100%>
+
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Collect"></a>Automatic information collection</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+    To collect the information, select "Options|Collection..." in the inventory window and follow step-by-step instructions.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="View"></a>Display information</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+    Information displayed in Inventory window.
+    <BR><BR>
+    There are two parts in the Inventory window:
+    <UL>
+    <LI>To the left - is the list of computers, information was collected from;
+    <LI>To the right - is the information on selected computer.
+    </UL>
+    All the information is divided into several parts:
+    <UL>
+    <LI>General - username, computer name, Windows version, creation information;
+    <LI>Misc - Ip addresses, MAC addresses, disk drives;
+    <LI>Hardware - computer's hardware list;
+    <LI>Software - computer's software list;
+    <LI>History - track of hardware and software changes;
+    <LI>Additional - your own information, added to the collected (serial numbers, users, journals etc.);
+    </UL>
+  </P>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="History"></a>History</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   Hardware and software changes history is saved and shown in the "History" tab of  the Inventory window.
+   The green color indicates the new hardware and software, red color - deleted hardware and software,
+   black color - changed parameters (username, Windows version etc.).
+   <BR><BR>
+   All changes are reported in the history by default.
+   Use <a href="InventoryFilters.htm">history filters</a>, to specify, what you should be informed of.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="EMail"></a>E-mail notification</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   FPinger may notify you via the e-mail about Inventory changes.
+   For example, if a sound card disappears on any computer or some games are installed, you will be notified about this.
+   Notification parameters are configured in the <a href="InventoryCfg.htm">Inventory Options</a>
+   in "Collection|E-Mail" tabset.
+   <BR><BR>
+   Use <a href="InventoryFilters.htm">history filters</a>, to specify, what you should be informed of.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Reports"></a>Reports creation</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+    <UL>
+      <LI> To create a report on the computer,
+           select "<b>Computer</b>" in the "<b>Reports</b>" menu and then select the required report.
+           <BR><BR>
+      <LI> To create a hardware report, select "<b>Hardware</b>" in the "<b>Reports</b>" menu and then select the required report.
+           <BR><BR>
+      <LI> To create a report on the number of products installed, select "<b>Software</b>" in the "<b>Reports</b>" menu and then select "<b>Software Licenses</b>".
+           <BR><BR>
+      <LI> To view the owners of the software, select "<b>Software</b>" in the "<b>Reports</b>" menu and then select "<b>Software Owners</b>".
+    </UL>
+ 
+  You may open the created HTML reports in Microsoft Word at once.
+  To do it, select "<b>Reports|Open in Microsoft Word</b>".
+  This option allows you to modify the report after creation.
+  <br><br>
+  To change the report style, see <a href="Templates.htm">Templates</a> chapter.
+  <br><br>
+  To define, what should be shown in the general or computer report, see <a href="InventoryCR.htm">computer report options</a> chapter.
+  <br><br>
+  See <a href="FAQInventory.htm">Inventory FAQ (Frequently Asked Questions)</a> and 
+  <a href="Templates.htm">templates section</a> chapters 
+  for additional information about reports.
+  </P>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Additional"></a>Additional parameters for computers</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   You may add your own information to the collected (define serial numbers, for example).
+   You may do it in the "Additional|Computers" tab in the Inventory window.
+   "View|Edit Mode" allows you to alter the way additional information is displayed: view or edit.
+   Additional parameters list is <a htef="InventoryAP.htm">configurable</a> and is unlimited;
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Users"></a>Assigning users to the computers</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   You may assign users to the computers, define their names, birthdays, addresses etc.
+   This can be done in the "Additional|Users" tab in the Inventory window.
+   "View|Edit Mode" allows you to alter the way additional information is displayed: view or edit.
+   Additional parameters list is <a htef="InventoryAP.htm">configurable</a> and is unlimited;
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Journals"></a>Journals</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   You may keep track of repairs, upgrades or anything else for each computer.
+   This can be done in the "Additional|Journals" tab in the Inventory window.
+   "View|Edit Mode" allows you to alter the way additional information is displayed: view or edit.
+   Additional parameters list is <a htef="InventoryAP.htm">configureable</a> and is unlimited;
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="ExportWeb"></a>Export information to Web Site</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+    In order to export computer's software and hardware information to a Web Site,
+    select  "<b>File|Export|Web site...</b>" in the Inventory window.
+    Specify the folder, where the required html files will be created and click the "OK" button.
+    After this, the main exported file (Index.htm) will be opened, from which the links to the other computers' Inventory information will be available.
+    <BR><BR>
+    See <a href="Templates.htm">Templates</a> chapter to change the created html files style.
+    <BR><BR>
+    After a successful exporting to a Web site, you may completely <a href="InventoryAutoExport.htm">automate this process</a>
+    to realize a constant Web site update on new information collected.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Export"></a>Export to the text file</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+    To export the hardware and software information to the text file, select, "<b>File|Export to|Text file</b>" in the Inventory window.
+    Specify the text file and click the "OK" button.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="ExportTab"></a>Export information to text files with tabulator separators</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+    To export the hardware and software information to the text file, select, "<b>File|Export to|Text files</b>" in the Inventory window.
+    Specify the folder for export, where the wiles will be created and click the "OK" button.
+    <BR><BR>
+    Created files may be easily imported to the other applications.
+    For example, select "File|Open|Text files" in Excel and follow step-by-step instructions.
+    This will allow a thorough data analysis, various reports creation, building diagrams etc. by means of these side applications, specializing in these operations.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Sort"></a>Computers sorting</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+    To sort the computers by name, information collect date, CPU speed, select "View|Sort" in the Inventory window, and then select the required sort mode. After closing the Inventory window, sorting by name is automatically enabled, because it is the fastest one and does not require all the Inventory data load
+    (it is only necessary to display all the .ini files in the Inventory folder).
+  </P><BR><BR>
+ </TD>
+ 
+</TABLE>
+ 
+</BODY>
+</HTML>

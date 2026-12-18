@@ -1,0 +1,128 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+ <h2>Collect.exe</h2><HR>
+ 
+In the program folder, there is a Collect.exe file - this is a special inventory collect client.
+To use it, select "Options|Configure..." in the inventory window and follow step-by-step instructions.
+<br><br>
+After the registration, a hidden variant of Collect.exe is sent to users (by request),
+which doesn't display anything during inventory collection and sending process.
+
+<h5>Collect.exe parameters list:</h5>
+
+You may also receive this list by launching Collect.exe with no parameters.
+You may create a ready command with all the parameters through the program's interface (Options|Configure...);
+<BR><BR>
+
+<TABLE width=100%>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT>-s:address[:port][;address...]</TH>
+  <TR><TH width=30></TH><TD>
+  list of addresses, collected information should be sent to.
+  You may specify several addresses through a semicolon and specify the port after the address through a colon.
+  For example: Collect.exe -s:admin;stockman:5555. If you don't specify the port, then a default port is used (9997).
+  <br><br>
+  </TD>
+ 
+  <TR><TH COLSPAN=2 ALIGN=LEFT>-t:timeout</TH>
+  <TR><TH width=30></TH><TD>
+  Inventory send timeout in milliseconds.
+  It is used to establish connection only.
+  After the connection is established, timeout is not taken into account, not to interrupt data send in the middle of the way.
+  It is usually used to exclude very long connections, when inventory collect server is down or inaccessible.
+  <br><br>
+  Example: Collect.exe -s:server_name -t:2000
+  <br><br>
+  </TD>
+ 
+  <TR><TH COLSPAN=2 ALIGN=LEFT>-f:folder</TH>
+  <TR><TH width=30></TH><TD>
+  Collect inventory to a specified folder.
+  It is usually used to collect inventory information from computers not present on your network.
+  See <a href="InventoryImport.htm">inventory data import</a> chapter for more information.
+  <br><br>
+  </TD>
+ 
+  <TR><TH COLSPAN=2 ALIGN=LEFT>-HDWithoutSerials</TH>
+  <TR><TH width=30></TH><TD>
+  Don't collect information on HHDs, which serial number was not retrieved.
+  <br><br>
+  </TD>
+ 
+  <TR><TH COLSPAN=2 ALIGN=LEFT>-WaitForUserName</TH>
+  <TR><TH width=30></TH><TD>
+  Force username definition wait.
+  On collecting inventory in Windows 95/98 through the network domain script, username is never retrieved.
+  This is a Windows 95/98 error: if you request a username after logging in, Windows will respond, that the user has not logged in yet, until desktop appears.
+  We have foreseen this parameter to avoid this.
+  Be careful while using it.
+  If you collect inventory through the network domain script and it is configured in such a way that Windows must wait for its closure, then Collect.exe will wait until Windows boots up, and Windows will wait until Collect.exe finishes the inventory collect process, i.e. Windows will not boot up, until you terminate Collect.exe.
+  <br><br>
+  </TD>
+ 
+  <TR><TH COLSPAN=2 ALIGN=LEFT>-Desktop -StartMenu</TH>
+  <TR><TH width=30></TH><TD>
+  The Start menu and desktop shortcuts analysis.
+  <br><br>
+  Collect.exe is by default collecting the information about the software in the "Add/remove programs" folder. If this is not enough, you may use these keys. Then Collect.exe will find all the shortcuts on your Desktops and in the Start menu of all users, identify, what applications they refer to, and retrieve the information about the inventor and the commentary from the corresponding exe-files.
+  <br><br>
+  This operation usually takes 3 to 10 seconds, so it is disabled by default.
+  <br><br>
+  </TD>
+ 
+</TABLE>
+
+<BR><BR>
+Next are the filter-parameters. Enabling them skips identification of the corresponding devices, which speeds up the inventory collect process:
+<BR><BR>
+
+<TABLE width=100%>  
+  
+<TR><TH WIDTH=100>-UserName</TH><TD>User name</TD>
+<TR><TH nowrap>-Windows</TH><TD>Windows version</TD>
+<TR><TH nowrap>-IP</TH><TD>IP addresses</TD>
+<TR><TH nowrap>-MAC</TH><TD>MAC addresses</TD>
+<TR><TH nowrap>-Drives</TH><TD>Drives</TD>
+<TR><TH nowrap>-HDSerials</TH><TD>Hard drives serial numbers</TD>
+<TR><TH nowrap>-DisplaySettings</TH><TD>Display settings</TD>
+<TR><TH nowrap>-VideoMemory</TH><TD>The size of video-card memory</TD>
+<TR><TH nowrap>-Software</TH><TD>The list of installed software</TD>
+ 
+<TR><TH nowrap>-Processor</TH><TD>Processors</TD>
+<TR><TH nowrap>-Memory</TH><TD>Memory</TD>
+<TR><TH nowrap>-BIOS</TH><TD>BIOS</TD>
+<TR><TH nowrap>-Monitor</TH><TD>Monitors</TD>
+<TR><TH nowrap>-Display</TH><TD>Displays adapters</TD>
+<TR><TH nowrap>-Keyboard</TH><TD>Keyboards</TD>
+<TR><TH nowrap>-Mouse</TH><TD>Mice and other pointing devices</TD>
+<TR><TH nowrap>-FloppyDisk</TH><TD>Floppy disk drives</TD>
+<TR><TH nowrap>-CDROM</TH><TD>DVD/CD-ROM drives</TD>
+<TR><TH nowrap>-DiskDrive</TH><TD>Disk drives</TD>
+<TR><TH nowrap>-TapeDrive</TH><TD>Tape drives</TD>
+<TR><TH nowrap>-Net</TH><TD>Network adapters</TD>
+<TR><TH nowrap>-Modem</TH><TD>Modems</TD>
+<TR><TH nowrap>-SoundCard</TH><TD>Sound cards</TD>
+<TR><TH nowrap>-MEDIA</TH><TD>Sound, video and game controllers</TD>
+<TR><TH nowrap>-SCSIAdapter</TH><TD>SCSI and RAID controllers</TD>
+<TR><TH nowrap>-1394</TH><TD>IEEE 1394 Devices</TD>
+<TR><TH nowrap>-MultiPortSerial</TH><TD>Multi-port serial adapters</TD>
+<TR><TH nowrap>-MultiFunction</TH><TD>Multifunction adapters</TD>
+<TR><TH nowrap>-PCMCIA</TH><TD>PCMCIA adapters</TD>
+<TR><TH nowrap>-MTD</TH><TD>PCMCIA and Flash memory devices</TD>
+<TR><TH nowrap>-SmartCardReader</TH><TD>Smart card readers</TD>
+<TR><TH nowrap>-Infrared</TH><TD>Infrared devices</TD>
+<TR><TH nowrap>-Battery</TH><TD>Batteries</TD>
+<TR><TH nowrap>-HIDClass</TH><TD>Human interface devices</TD>
+<TR><TH nowrap>-MediumChanger</TH><TD>Medium changers</TD>
+<TR><TH nowrap>-Image</TH><TD>Imaging devices</TD>
+<TR><TH nowrap>-LocalPrinter</TH><TD>Local printers</TD>
+<TR><TH nowrap>-NetPrinter</TH><TD>Network printers</TD>
+
+</TABLE>
+    
+
+</BODY>
+</HTML>

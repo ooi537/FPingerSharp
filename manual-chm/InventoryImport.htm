@@ -1,0 +1,31 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+
+<h2>Inventory data import</h2><HR>
+ 
+<h5>FPinger allows to import the inventory data from external sources.</h5>
+
+This is usually required to collect inventory information from remote computers not on your network.
+This is how it is done:
+
+<UL>
+<LI> Insert an empty diskette. Copy the Collect.exe file from FPinger catalog to it. 
+     Create the Get.bat file on your diskette, which must contain following lines:
+     <br><br>
+     <UL>
+     Collect.exe -f:a:\
+     </UL>
+     <br><br>
+<LI> Insert this diskette in every remote computer you need to inventory, and launch the Get.bat file.
+     This command will collect the information from the computer and save it to your diskette.
+     <br><br>
+<LI> After collecting all the information you need, return to your computer, insert the diskette in the drive, open the Inventory window in FPinger, select "File | Import... ", specify the drive and click the OK button.
+     FPinger will collect new inventory information and will display, from which computers was the information collected.
+     Further on the general instructions according to your settings will be performed such as e-mail notification, Web site updates etc.
+</UL>
+
+</BODY>
+</HTML>

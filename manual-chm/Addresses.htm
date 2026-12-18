@@ -1,0 +1,54 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+  <h2>Addresses</h2><HR>
+  
+  <h5><IMG SRC="Ball.jpg">&nbsp First, you need to understand the difference between a hostname and a host address:</h5>
+  <UL>
+    A host address or TCP/IP address  consists of 4 numbers between 0 and 255 separated by a period. 
+    For example, 64.113.35.199 would be a valid TCP/IP address. Every computer on the Internet 
+    (or any other TCP/IP network), including your PC, has a unique TCP/IP address. 
+    So, in order for your computer to be able to connect to any other computer on the Internet, 
+    it has to find out the TCP/IP address of that computer.
+  </UL>
+  
+  <h5><IMG SRC="Ball.jpg">&nbsp Now, how does my computer find the TCP/IP address of that FTP server, 
+    or that site I'm surfing to on the World Wide Web?</h5>
+  <UL>
+    Well you are giving it to your computer! 
+    Of course you rarely enter a TCP/IP address, usually you just enter something like www.host.com, 
+    also known as a hostname. Your computer then uses this hostname to find out the TCP/IP address. 
+    This process is called 'resolving' a hostname.
+  </UL>  
+  
+  <h5><IMG SRC="Ball.jpg">&nbsp How does this work?</h5>
+  <UL>
+    First, your computer will look in your hosts file. 
+    The hosts file is located on your computer and it is a simple text file that looks something like this:
+    
+    <br><br>
+
+    127.0.0.1 localhost<br>
+    120.56.98.45 www.host.com<br>
+    etc.
+    <br><br>
+
+    If this hosts file is not present, or it does not contain the hostname we are looking for, 
+    your computer will connect to a DNS (Domain Name Server) server and try to resolve the hostname there. 
+    Which DNS server your computer will connect to is specified in the TCP/IP settings of your computer.
+    The DNS server is in fact nothing more but a list of hostnames and the matching TCP/IP addresses.
+  </UL>  
+  
+  <h5><IMG SRC="Ball.jpg">&nbsp So what does all this have to do with FPinger?</h5>
+  <UL>
+    Most functions in FPinger will require a TCP/IP address or a hostname. 
+    If you enter a hostname, FPinger will find out the TCP/IP address if needed and vice versa.
+    FPinger use the standard DNS functions.
+    These functions are also used by other applications, like your e-mail client or web browser. 
+    The standard DNS resolve functions use your computers network settings to locate your DNS server.
+  </UL>  
+
+</BODY>
+</HTML>

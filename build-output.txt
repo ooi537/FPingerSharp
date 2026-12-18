@@ -1,0 +1,1 @@
+BUILD OK: D:\aicode\FPingerSharp\release\FPingerSharp.exe

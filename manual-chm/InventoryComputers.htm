@@ -1,0 +1,54 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+
+<h2>Editing</h2><HR>
+
+<h5>Adding the computer information manually</h5>
+<UL>
+  To add a new computer to your inventorization select "<b>Edit|Add New Computer Manually</b>".
+  <br><br>
+  This option is usually required under operational systems, different from Windows.
+  To collect inventorization information from computers which are not on your network, see chapter 
+  <a href="InventoryImport.htm">Inventorization data import</a>.
+  <br><br>
+  After selecting 'Add new computer manually', you will be asked to specify the name of the new computer.
+  Computer's name shouldn't match existing one, otherwise, you will receive a notifying message.
+  <br><br>
+  After adding the computer, edit mode is automatically started ("<b>View|Edit mode</b>").
+</UL>
+<h5>Changing computer parameters</h5>
+<UL>
+  To change the computer parameters, start the Edit mode ("<b>View|Edit mode</b>").
+  After this you will be able to change the computer parameters using appropriate editors.
+  <br><br>
+  Adding/deleting is available in the hardware and software context menu accordingly.
+</UL>
+<h5>Deleting a computer</h5>
+<UL>
+  To delete a computer from list, right-click it and select "<b>Delete</b>",
+  or use the menu item "<b>Edit|Delete</b>".
+  <br><br>
+  After confirming the operation, computer will be deleted from list.
+</UL>
+<h5>Merging computers</h5>
+<UL>
+  Computers identification in the inventorization is carried away strictly according to their names.
+  This increases the inventorization speed greatly, as it is not necessary to read all the base after receiving the information on some computer from Collect.exe, it is enough to open the ini-file with the computer name in the Inventory directory.
+  <br><br>
+  On the other hand, after renaming any computer on your network, an old computer will remain in your inventorization database, and a new one will appear.
+  <br><br>
+  If this had happened, select one of the computers from the list, right-click it and select "<b>Merge Two Computers...</b>",
+  or select the menu item "<b>Edit|Merge Two Computers...</b>".
+  <br><br>
+  A "<b>Merge Two Computers</b>" dialog window will appear.
+  <br><br>
+  The program will define, which computer is old, and which is new, by the time of last information collecting and the IP addresses values.
+  If this did not happen, specify the old and the new computers manually.
+  After clicking the 'OK' button, additional information from the old computer will be transferred to a new one, and the old one will be deleted from your inventorization list.
+  <br><br>
+</UL>
+</BODY>
+</HTML>

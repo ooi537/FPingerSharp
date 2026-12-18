@@ -1,0 +1,188 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+ <h2>Templates</h2><HR>
+
+There is a report style change and new report creation mechanism in FPinger.
+You may, for example, translate it, add your company logo etc.
+This allows getting a ready-to-print report after the generation, according to the format requirements in your company.
+There is a "Templates" folder in the program folder.
+All template files are stored here.
+In the following table, each file format and description is giver.
+We recommend you to make copies of these files before applying changes (for backup).
+
+<br><br>  
+<TABLE WIDTH=100%>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT>Computer.dot</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Template-file for computer report generation in Microsoft Word format:
+      "Reports|Computer|Computer...".
+      <br><br>
+      To edit this file, launch Microsoft Word and open it with
+      "File|Open|Document templates (*.dot)".
+      <br><br>
+      Warning, if you simply launch this file, then, as it is a template document, Microsoft Word will automatically create a new file basing on the one you opened, and you will have problems saving it to the initial template. 
+      We strongly recommend you to open it in the way we have mentioned above.
+      <br><br>
+      Positions for inserting values while creating the report are assigned through the bookmarks ("Insert|Bookmark...").
+      The list of the bookmark names, supporting FPinger are shown in the following table and the template file by default.
+      If you don't want FPinger to show any information on generation, delete the appropriate string or a bookmark.
+      <br><br>
+      <TABLE WIDTH=100%>  
+      <TR><TH WIDTH=100>Bookmark name</TH><TH>Displays</TH></TR>
+      <TR><TH WIDTH=100>USER</TH><TD>Full name of the first user
+        from users list in additional parameters</TD></TR>
+      <TR><TH WIDTH=100>DEPARTMENT</TH><TD>Department</TD></TR>  
+      <TR><TH WIDTH=100>HOST_NAME</TH><TD>Computer name</TD></TR>  
+      <TR><TH WIDTH=100>USER_NAME</TH><TD>User name</TD></TR>  
+      <TR><TH WIDTH=100>COLLECTION_TIME</TH><TD>The time of the last information collection</TD></TR>  
+      <TR><TH WIDTH=100>WINDOWS_NAME</TH><TD>Windows name</TD></TR>  
+      <TR><TH WIDTH=100>WINDOWS_SP</TH><TD>Windows service pack</TD></TR>  
+      <TR><TH WIDTH=100>IP_ADDRESSES</TH><TD>IP addresses of computer</TD></TR>
+      <TR><TH nowrap>MAC_ADDRESSES</TH><TD>MAC addresses of computer</TD></TR>
+      <TR><TH nowrap>TOTAL_SPACE</TH><TD>Total size of local drives</TD></TR>
+      <TR><TH nowrap>FREE_SPACE</TH><TD>Free size of local size</TD></TR>
+      <TR><TH nowrap>DISPLAY_SETTINGS</TH><TD>Display settings</TD></TR>
+      <TR><TH nowrap>HARDWARE_NAME</TH><TD>Type of device (processor, memory, etc)</TD></TR>
+      <TR><TH nowrap>HARDWARE_VALUE</TH><TD>Device name</TD></TR>
+      <TR><TH nowrap>SOFTWARE</TH><TD>Software list</TD></TR>
+      <TR><TH nowrap>DATE</TH><TD>Date of report generation</TD></TR>
+      </TABLE>
+      <br>
+      To insert additional (user adjustable) computer properties, add bookmarks with their names.
+      <br><br>
+      You should take into account that HARDWARE_NAME, HARDWARE_VALUE and SOFTWARE bookmarks should be in the cells of some table, because FPinger calls out Word commands on report generation to add one more string to a table, and if the cursor is not located in the table, an error message will appear.
+      The table may contain a random number of columns.
+      The settings of which software and hardware it is necessary to display on report generation are assigned in "Options|Computer report...".
+      <br><br>
+      You may create a new template for this report, adding new bookmarks into it, or editing the existing template file.
+      <br><br>
+      It is also possible to have different computer report types, for example one for the accountant, the other for the administrator and so on.
+      To do it, copy the Computer.dot file to the same folder under the other name and it will appear in the computer report menu. Configure the format for each template file and that's it.
+    </P><BR><BR>
+    </TD>
+ 
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Computer"></a>Computer.htm</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Template file for computer report generation in HTML format:
+      "Reports|Computer|Computer...".
+      The previous template analog, but for HTML.
+      <br><br>
+      This template is also used for htm files generation on exporting to a Web site.
+      <br><br>
+      To edit this file, open it in any HTML editor (or in Notepad).
+      <br><br>
+      The positions of values on report generation are assigned through the keys in the following format:
+      <BR><BR>
+      &lt;!--KEY_BEGIN--&gt;<BR>
+      %KEY%<BR>
+      &lt;!--KEY_END--&gt;<BR>
+      <BR>
+      If a required value is assigned on report generation then it replaces the field %KEY%, if not, everything from &lt;!--KEY_BEGIN--&gt; to &lt;!--KEY_END--&gt;
+      is deleted inclusively. For example, you need to insert a username: if it is assigned, a position of %USER_NAME% key is searched and a user name is entered instead of it,
+      if a username is not assigned (for example, it was skipped on inventory collection according to the settings),
+      then everything from key &lt;!--USER_NAME_BEGIN--&gt; to &lt;!--USER_NAME_END--&gt; is deleted inclusively.
+      If you want to leave this field even if a value is not assigned,
+      do not specify the &lt;!--KEY_BEGIN--&gt; or &lt;!--KEY_END--&gt;.
+      <br><br>
+      The list of the allowed keys is presented in the previous table and is completely presented in the template file by default.
+      Keys for each device type are not specified in the table:
+      in an HTML template, in contrast to a Word template, every device type is taken out to a separate section.
+      This allows great flexibility during the report generation. 
+      For example, you may add an additional parameter in the program settings -
+      a graphic card serial number, and configure the report in such a way that this number would be displayed near the graphic card name.
+      <br><br>
+      To insert additional (user adjustable) computer properties, add the keys with their names.
+      There is an exception for them - there should be a SPACE in front of BEGIN and END words instead of underlining.
+      See the example in the default template file.
+      <br><br>
+      You may create a new template for this report, adding the necessary fields into it, or edit the existing template file.
+      <br><br>
+      It is also possible to have different computer report types, for example one for the accountant, the other for the administrator and so on.
+      To do it, copy the Computer.dot file to the same folder under the other name and it will appear in the computer report menu. Configure the format for each template file and that's it..
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Computers"></a>Computers.htm</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Template file for exporting into Web site.
+      <br><br>
+      It is displayed on the left, as a frame with the computers list.
+      <br><br>
+      On this report generation a format for displaying each section and a hyperlink to a computer is required.
+      It is assigned by the section in this file:
+      <br><br>
+      &lt;!--ITEM_BEGIN--&gt; %DEPARTMENT% &lt;!--SUBITEM_BEGIN--&gt; %COMPUTER% &lt;!--SUBITEM_END--&gt; &lt;!--ITEM_END--&gt;
+      <br><br>
+    </P><BR><BR>
+    </TD>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT>Index.htm</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Template file of the basic file for exporting into a Web site.
+      Does not contain any keys. It is just copied to a Web site folder.
+      <br><br>
+      Contains two frames: 
+      <UL>
+      <LI>left - a computers list (template - <a href="#Computers">Computers.htm</a>);
+      <LI>right - a selected computer information (template - <a href="#Computer">Computer.htm</a>).
+      </UL>
+    </P><BR><BR>
+    </TD>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT>List.htm</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Template file for inventory report generation from the "General" and "Misc" menus.
+      Each string display format is required on this report generation.
+      It is assigned by the section in this file:
+      <br><br>
+      &lt;!--ITEM_BEGIN--&gt; %NAME% %VALUE% &lt;!--ITEM_END--&gt;
+      <br><br>
+      The position for whole information insertion is assigned by the key &lt;!--INSERT_HERE--&gt;
+      <br><br>
+      Keys %REPORT_NAME% and %DATE% assign positions for report name and report creation date correspondingly.
+      <br><br>
+      See template file as an example.
+    </P><BR><BR>
+    </TD>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT>Report.htm</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Template file for inventory report generation from the "Hardware" and "Software" menus.
+      An each string format display and sub-element display format is required on this report generation.
+      It is assigned by the section in this file:
+      <br><br>
+      &lt;!--ITEM_BEGIN--&gt; %NAME% &lt;!--SUBITEM_BEGIN--&gt; %HOST_NAME% &lt;!--SUBITEM_END--&gt; %COUNT% &lt;!--ITEM_END--&gt;
+      <br><br>
+      Keys %REPORT_NAME% and %DATE% assign positions for report name and report creation date correspondingly.
+      <br><br>
+      See template file as an example.
+    </P><BR><BR>
+    </TD>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT>SQL.sql</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Template file for SQL file generation to export into database.
+      You may edit the column types, add links, indexes etc. 
+      We did not add these parameters, because some databases do not support them
+      (MySQL abilities are rather limited, for example).
+      Template file is configured for Microsoft Access and MySQL databases by default.
+      For example, you will need to change DATETIME to DATE in Oracle.
+      <br><br>
+      You may see the inventory base structure by the contents of this file.
+    </P><BR><BR>
+    </TD>
+    
+</TABLE>
+</BODY>
+</HTML>

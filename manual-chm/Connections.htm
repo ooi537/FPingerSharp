@@ -1,0 +1,163 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+ <h2>FWatcher</h2><HR>
+
+<h5>FWatcher allow:</h5>
+<UL>
+<LI>To log accesses to your computer;
+<LI>To log opened or rewritten files on your computer via the network;
+<LI>Kick connected users automatically and manually;
+<LI>Display the information on the connected user;
+<LI>Play the sound signal if someone accessed your computer via the network.
+</UL>
+
+<h5>There are three sections in FWatcher window:</h5>
+<UL>
+<LI> Current connections - here files opened currently are shown;
+<LI> Former connections - here files opened before are shown;
+<LI> Information panel - here you can see the information on the selected user or file.
+</UL>
+
+<h5>Tips:</h5>
+<UL>
+<LI>To select computer on the map and see its location, double click it, or right-click it and select "<b>Select on the Map</b>";
+<LI>To open file or folder, double click it, or right-click it and select "<b>Open File</b>";
+<LI>To open a computer in Explorer or
+    <a href="Glossary.htm#TotalCmd">Total Commander</a> or
+    <a href="Glossary.htm#FAR">FAR</a>,
+    right-click it and select "<b>Open in Explorer</b>" or "<b>Open in TotalCmd</b>" or "<b>Open in FAR</b>";
+<!--WATCHER_BEGIN--<
+<LI>If you hover the mouse over a computer in the list, you can see its description in a hint;
+>!--WATCHER_END-->
+<LI>Current state of FWatcher is displayed in the
+<a href="TrayIcon.htm">tray icon</a>.
+</UL>
+
+<H5>Toolbar and menu contain the following items:<h5>
+
+<strong>
+
+<TABLE width=100%>
+
+ <TR><TH COLSPAN=2 ALIGN=LEFT></a>Connections</TH>
+ <TR><TH WIDTH=20>&nbsp;</TH><TD>
+  <menu>
+   <LI><a href="#Refresh">Refresh</a>
+   <LI><a href="#Kick">Kick</a>
+   <LI><a href="#ClearHistory">Clear History</a>
+   <LI><a href="#Options">Options</a>
+   <LI><a href="#Exit">Exit</a>
+ </menu>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT></a>Kick</TH>
+ <TR><TH WIDTH=20>&nbsp;</TH><TD>
+  <menu>
+   <LI><a href="#Kick">Kick</a>
+   <LI><a href="#Add">Add to Kicklist</a>
+   <LI><a href="#Delete">Delete from Kicklist</a>
+   <LI><a href="#KickEverybody">Kick Everybody</a>
+   <LI><a href="#KickAccordingToKicklist">Kick According to Kicklist</a>
+   <LI><a href="#KickNobody">Kick nobody</a>
+   <LI><a href="#Options">Options</a>
+ </menu>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT></a>Help</TH>
+ <TR><TH WIDTH=20>&nbsp;</TH><TD>
+  <menu>
+   <LI><a href="#Help">Help</a>
+ </menu>
+ </TD>
+ 
+</table>
+</strong>
+
+<br><hr><br>
+ 
+<TABLE width=100%>
+
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Refresh"></a>Refresh</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   Refresh the current connections list.
+  </P><BR><BR>
+ </TD>
+
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Kick"></a>Kick</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   Kick selected users.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="ClearHistory"></a>Clear history</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   Clear the previous connections list.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Options"></a>Options</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   Configure FWatcher and black(white) kicklist.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Exit"></a>Exit</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   Close FWatcher window.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Add"></a>Add to kicklist</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+  Add the selected user to a black(white) kicklist.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Delete"></a>Delete from Kicklist</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   Delete the selected user from a black(white) kicklist.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="KickEverybody"></a>Kick everybody</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   Disconnect all users accessing your computer automatically.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="KickAccordingToKicklist"></a>Kick according to Kicklist</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   If the kicklist is white, all users not in it, will be automatically disconnected.<br>
+   If the kicklist is black, all users in it, will be automatically disconnected.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="KickNobody"></a>Kick nobody</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   Disable automatic disconnect.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Help"></a>Help</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   View this help file.
+  </P><BR><BR>
+ </TD>
+ 
+</TABLE>
+</BODY>
+</HTML>

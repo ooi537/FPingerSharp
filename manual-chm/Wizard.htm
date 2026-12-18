@@ -1,0 +1,82 @@
+<HTML>
+<HEAD>
+ <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+<h2>Wizard</h2><HR>
+  
+  <h5>Wizard lets you to create the initial map.</h5>
+  
+  Friendly Pinger will scan the range of IP-addresses and get DNS information about each <a href="Addresses.htm">address</a>.
+  The device will be added, if network DNS server knows it.<br><br>
+  
+  <h5>Choose "File|Wizard..." to display the Wizard dialog box.</h5>
+  
+<TABLE width=100%>
+
+ <TR><TH COLSPAN=2 ALIGN=LEFT>Wizard consists the three steps:</TH></TR>
+ <TR><TH WIDTH=38></TH><TD>
+  <br>
+   1. <a href="#Step1">Entering the range of addresses you want to scan</a>;<br><br>
+   2. <a href="#Step2">Scanning</a>;<br><br>
+   3. <a href="#Step3">Adding devices</a>.<br><br>
+ </TD></TR>
+ 
+</table>
+  
+<br><hr><br>
+ 
+<TABLE WIDTH=100%>
+
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Step1"></a>1. Entering the range of addresses you want to scan</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   Friendly Pinger will display IP-address of your computer
+   and will offer an exemplary range of IP-addresses for scanning.
+   <br><br>
+   You can enter another IP-address to change the exemplary range, 
+   or enter range manually. For example: "10.129-135.1-9.1-9";
+   <br><br>
+   If some addresses in your network are not present, their definition can occupy rather long time.<br>
+   You can reduce it, by setting a <b>timeout</b>.
+   <br><br>
+   Press "Next" button to begin network scanning.
+  </P><BR><BR>
+ </TD>
+  
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Step2"></a>2. Scanning</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   Friendly Pinger will scan your network.
+   <BR><BR>
+   The inquiry to the DNS-server will be sent for each IP-address for it host-name reception.
+   <BR><BR>
+   If DNS-server knows some IP-address, it will be added to the list of the found devices.
+   <BR><BR>
+   Remove tick from devices, which you don't want to add to the map.
+   <BR><BR>
+   The ticks specify, what devices will be added to the map.
+   By default only those devices are checked, which are not present on the map.
+   <BR><BR>
+   After searching, press "Next" button to set the adding parameters
+   or press "Back" button to search and add to the list other devices in another range.
+  </P><BR><BR>
+ </TD>
+  
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Step3"></a>3. Adding devices</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   To add the found devices to the map, you should specify the following parameters:
+   <MENU>
+     <LI>The type of found devices;
+     <LI>What to use for addresses: DNS-name or IP-address;
+     <LI>If DNS suffix is present in your network, you can remove it from devices names;
+     <LI>Choice, where you want to add devices: onto a new map, or onto the current map.
+   </MENU>
+   After "Next" button pressing, devices will be added to the map.
+  </P>
+ </TD>
+  
+</TABLE>
+</BODY>
+</HTML>

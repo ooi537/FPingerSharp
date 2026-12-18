@@ -1,0 +1,73 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+
+<h2>Exporting the Inventorization data through ADO</h2><HR>
+
+FPinger allows to export the Inventorization data through <a href="Glossary.htm">the ADO framework</a> into practically any database, 
+supporting SQL (e.g. Oracle, Microsoft SQL Server, Microsoft Access, MySQL).
+
+<h5>Choose "File|Export to|Database through ADO..." to export the inventorization data into database.</h5>
+
+An "Export into Database through ADO" dialog window will appear, in which the following elements are available:
+<BR><BR>
+<TABLE WIDTH=100%>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT>Configure ADO connection</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Before exporting into database, one should configure ADO connection with the database.
+    <BR><BR>
+    Oracle and Microsoft SQL Server put several providers for exporting via ADO at your disposal,
+    so there shouldn't be much trouble, exporting into these databases.
+    You specify the proper provider, server, username, password and test your connection.
+    <BR><BR>
+    Exporting into Microsoft Access is realized through ODBC driver.
+    ODBC drivers are configured in "Windows | Control panel | Administration | Data Sources (ODBC)".
+    Create the new data source based on the ODBC driver for  Microsoft Access, 
+    here you can also create a database, you are going to export into. 
+    After this, the database in the 'Configure ADO connection' tab in your FPinger will appear.
+    Select it, specify the username, password and test the connection.
+    You can find more information about ODBC data sources configuring in Windows Help Manual.
+    <BR><BR>
+    ODBC driver for MySQL you may download here:<br>
+    <a href="http://www.mysql.com/downloads/api-myodbc.html">http://www.mysql.com/downloads/api-myodbc.html</a>
+    <BR><BR>
+    In 'ADO connection settings' you may select exporting into Excel, dBase and other databases. 
+    FPinger currently supports only SQL-compatible databases, that is why exporting into mentioned 
+    databases is impossible. We plan to enable this option in future.
+    You can now export into Excel by exporting data into Access first, and then, using Access, export into Excel or dBase files.
+    </P><BR><BR>
+    </TD>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT>Configuring the table creation script</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    View or edit the <a href="Templates.htm">template file for table generation in database</a>.
+    There are commands for table creation in the template file, in which the inventorization data will be stored.
+    You may edit column types, add links, indexes etc.
+    We did not apply these parameters, because some databases do not support them (e.g. MySQL capabilities are rather limited).
+    You can learn the inventorization database structure by the contents of this file.
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT>Current table</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    The exporting process may take quite a lot of time.
+    This tab shows, which table is being created in the database, and the percentage of it's infill.
+    This tab is activated after selecting "Export" only.
+    </P><BR><BR>
+    </TD>
+    
+</TABLE>
+<BR>
+Specify the required parameters and click "<b>Export</b>" to export into database or Cancel to abort the operation.
+<BR><BR>
+After a successful exporting into database you may completely <a href="InventoryAutoExport.htm">automate this process</a>
+for everyday exporting.
+
+</BODY>
+</HTML>

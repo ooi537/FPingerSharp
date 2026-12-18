@@ -1,0 +1,223 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+ <h2>Plugins</h2><HR>
+  
+Plugins allow extending the device scan types.<br>
+3 plugins are included in the distributive:
+<ul>
+<li><b>Connect</b> - allows checking the device by connecting to the definite TCP port.
+<li><b>FileExist</b> - allows checking the device by the file existence check.
+Defining the following network path: \\Computer\Share\File is possible.
+<li><b>FolderExist</b> - allows checking the device by the folder existence check.
+Defining the following network path: \\Computer, \\Computer\Share is possible.
+</ul>
+
+<h5>How to create your own plugins</h5>
+
+There are two types of plugins: address check plugins (Ping, FileExist, FolderExist) 
+and service check plugins (FolderExist). Plugin is a dll-file.
+The best way to create your own plugin is to copy the existing one and edit it.
+Plugins should be stored in the Plugins folder, in the FPinger directory,
+or any other sub-directories in the Plugins folder.
+You should re-run FPinger after adding a new plugin.
+<br><br>
+Creation of the new plugin implies the knowledge of some programming language,
+allowing the creation of dll-files. Further the description of all the interface functions, may be used in the plugins will be presented. The description is presented in the C++ and Pascal programming languages' syntax.
+
+<h5>Following functions are available for all plugins:</h5>
+
+<TABLE WIDTH=100%>
+  <TR><TH COLSPAN=2 ALIGN=LEFT>GetTitle</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY"><br>
+    <p>The GetTitle function is used to retrieve the plugin name, displayed in the plugin list.</p>
+    <UL>
+    <LI><h5>Prototype</h5>
+      <UL>
+      <LI><h5>void GetTitle(LPTSTR Buffer);</h5>
+      <LI><h5>Procedure GetTitle(Buffer: PChar); stdcall;</h5>
+      </UL>
+    <LI><h5>Parameters</h5>
+      <UL>
+      <LI><p>Buffer is a NULL-terminated line pointer, to which a plugin name should be inputted.
+             The name must not exceed the limit of 255 symbols.</p>
+      </UL>
+    </UL>
+    </P><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT>GetDescription</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY"><br>
+    <p>The GetDescription function is used to retrieve the plugin description, displayed in the plugin list on the plugin selection .</p>
+    <UL>
+    <LI><h5>Prototype</h5>
+      <UL>
+      <LI><h5>void GetDescription(LPTSTR Buffer);</h5>
+      <LI><h5>Procedure GetDescription(Buffer: PChar); stdcall;</h5>
+      </UL>
+    <LI><h5>Parameters</h5>
+      <UL>
+      <LI><p>Buffer is a NULL-terminated line pointer, to which a plugin description should be inputted.
+             The description must not exceed the limit of 255 symbols.</p>
+      </UL>
+    </UL>
+    </P><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT>GetSolveIP</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY"><br>
+    <p>The GetSolveIP function is used to define, whether the address, given to the plugin beforehand should trnsform into the IP address.
+    Usuall True, if the address represents the host name, or False, if the addres is a file name, folder name, LPT port name etc.</p>
+    <UL>
+    <LI><h5>Prototype</h5>
+      <UL>
+      <LI><h5>BOOL GetSolveIP();</h5>
+      <LI><h5>Function GetSolveIP: BOOL; stdcall;</h5>
+      </UL>
+    <LI><h5>Parameters</h5>
+      <UL>
+      <LI><p>Return value - True, if the plugin wishes to retrieve the IP address, or False if the transformation is not required.</p>
+      </UL>
+    </UL>
+    </P><BR>
+    </TD>
+
+</TABLE>
+
+
+<h5>Following functions for the address check are available for the plugins:</h5>
+
+<TABLE WIDTH=100%>
+  <TR><TH COLSPAN=2 ALIGN=LEFT>PingAddress</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY"><br>
+    <p>The PingAddress is used to check the device activity.</p>
+    <UL>
+    <LI><h5>Prototype</h5>
+      <UL>
+      <LI><h5>BOOL PingAddress(LPTSTR Address, LPTSTR Status, LPTSTR Error; DWORD iTimeOutMSec);</h5>
+      <LI><h5>Function PingAddress(Address: PChar; Status: PChar; Error: PChar; iTimeOutMSec: DWORD): BOOL; stdcall;</h5>
+      </UL>
+    <LI><h5>Parameters</h5>
+      <UL>
+      <LI><p>Address is a NULL-terminated line pointer, containing the device address.</p>
+      <LI><p>Status is a NULL-terminated line pointer, to which a devise status line should be inputted.
+             Status must not exceed the limit of 255 symbols.</p>
+      <LI><p>Error is a NULL-terminated line pointer, to which a device scan fatal error message should be inputted.
+             The error message must not exceed the limit of 255 symbols. You may not define it if the check was successful.
+             It is usually used when device scan type could not be initialized.</p>
+      <LI><p>TimeOutMSec - timeout in milliseconds, defined in the options of the device scan program.</p>
+      <LI><p>Return value is a logical value, true if the device is active and false if not.</p>
+      </UL>
+    </UL>
+    </P><BR>
+    </TD>
+
+</TABLE>
+
+<h5>Following functions are available for the service check plugins:</h5>
+
+<TABLE WIDTH=100%>
+  <TR><TH COLSPAN=2 ALIGN=LEFT>PingService</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY"><br>
+    <p>The PingService function is used to check the service activity.</p>
+    <UL>
+    <LI><h5>Prototype</h5>
+      <UL>
+      <LI><h5>BOOL PingService(LPTSTR Address, LPTSTR Status, LPTSTR Error; DWORD Port, LPTSTR UserName, LPTSTR Password, LPTSTR Params, DWORD iTimeOutMSec);</h5>
+      <LI><h5>Function PingService(Address: PChar; Status: PChar; Error: PChar; Port: WORD; UserName: PChar; Password: PChar; Params: PChar; iTimeOutMSec: DWORD): BOOL; stdcall;</h5>
+      </UL>
+    <LI><h5>Parameters</h5>
+      <UL>
+      Address is a NULL-terminated line pointer, containing the device address.</p>
+      <LI><p>Status is a NULL-terminated line pointer, to which a devise status line should be inputted.
+             Status must not exceed the limit of 255 symbols.</p>
+      <LI><p>Error is a NULL-terminated line pointer, to which a device scan fatal error message should be inputted.
+             The error message must not exceed the limit of 255 symbols. You may not define it if the check was successful.
+             It is usually used when device scan type could not be initialized.</p>
+      <LI><p>TimeOutMSec - timeout in milliseconds, defined in the options of the device scan program.</p>
+      <LI><p>Return value is a logical value, true if the device is active and false if not.</p>
+      
+      
+      <LI><p>Port is a port number, used by the plugin to connect to the service (see GetPortRequired below).</p>
+      <LI><p>UserName is a NULL-terminated line pointer containing the user name, used by the plugin when authorizing. (see GetUserNameRequired below).</p>
+      <LI><p>Password is a NULL-terminated line pointer containing the user name, used by the plugin when authorizing. (see GetPasswordRequired below).</p>
+      <LI><p>Params is a is a NULL-terminated line pointer containing random parameters, 
+             assigned by the user in the device properties (see GetParamsRequired below).</p>
+           </UL>
+    </UL>
+    </P><BR>
+    </TD>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT>GetPortRequired</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY"><br>
+    <p>The GetSolveIP function is used to define, if the plugin uses the port number.
+       If True, then the port number will be available for assignment in the device properties.
+    <UL>
+    <LI><h5>Prototype</h5>
+      <UL>
+      <LI><h5>BOOL GetPortRequired();</h5>
+      <LI><h5>Function GetPortRequired: BOOL; stdcall;</h5>
+      </UL>
+    <LI><h5>Parameters</h5>
+      <UL>
+      <LI><p>Return value - True, if the plugin uses the port number, otherwise, False.</p>
+      </UL>
+    </UL>
+    </P><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT>GetUserNameRequired</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY"><br>
+    <p>The GetUserNameRequired function is used to define, if the plugin uses the user name to authorize in the service.
+       If True, then the user name will be available for assignment in the device properties.
+    <UL>
+    <LI><h5>Prototype</h5>
+      <UL>
+      <LI><h5>BOOL GetUserNameRequired();</h5>
+      <LI><h5>Function GetUserNameRequired: BOOL; stdcall;</h5>
+      </UL>
+    <LI><h5>Parameters</h5>
+      <UL>
+      <LI><p>return value - True, if the plugin uses the user name, otherwise False.</p>
+      </UL>
+    </UL>
+    </P><BR>
+    </TD>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT>GetPasswordRequired</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY"><br>
+    <p>The GetPasswordRequired function is used to define, if the plugin uses the password for the service authorization.
+       If True, the password will be available for assignment in the device properties.
+       Be careful, the password is saved with the map, though encrypted, it is not the unilateral encryption, because it must be decoded on launch.
+       The decyphering code may be theoretically cut out of the program.
+       As an additional safeguard, the decyphering depends on the computer, that is why on transferring the map, one can not use the map password on the other computer that easily.
+    <UL>
+    <LI><h5>Prototype</h5>
+      <UL>
+      <LI><h5>BOOL GetPasswordRequired();</h5>
+      <LI><h5>Function GetPasswordRequired: BOOL; stdcall;</h5>
+      </UL>
+    <LI><h5>Parameters</h5>
+      <UL>
+      <LI><p>Return value - True, if the plugin uses the user's password, otherwise False.</p>
+      </UL>
+    </UL>
+    </P><BR>
+    </TD>
+
+</TABLE>
+
+</BODY>
+</HTML>
+
+

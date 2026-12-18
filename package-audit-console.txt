@@ -1,0 +1,6 @@
+PASS 运行 ZIP 解压副本核心自测
+PASS 运行 ZIP 解压副本 UI 启动自测
+PASS 运行包必需文件与清洁性（105 个 ZIP 条目）
+PASS 源码包完整源码和构建脚本（41 个 ZIP 条目）
+PASS 运行包和源码包各含 15 个现代 PNG
+PACKAGE AUDIT OK

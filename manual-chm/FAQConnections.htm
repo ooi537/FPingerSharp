@@ -1,0 +1,67 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+ <h2>FAQ about FWatcher</h2><HR>
+
+  <!--WATCHER_BEGIN--<
+  <h5><IMG SRC="Ball.jpg">&nbsp How can I see more information about connected computer?</h5>
+  <UL>
+    <UL>
+    <LI> Point your cursor to it. If there is such a computer on the map and hits are on, you will see its description;
+    <LI> Right-click the computer and you will be able to open it in Explorer, Total Commander or FAR or select it on the map, if this computer is present.
+    </UL>
+  </UL>
+  >!--WATCHER_END-->
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp I have added an user to the kicklist, but he still connects.</h5>
+  <UL>
+    <UL>
+    <LI> Make sure that Disconnect mode is selected (Menu: "Kick|Kick Everybody" or "Kick|Kick according to kicklist").
+    <LI> Make sure the "black" Kicklist mode is enabled, i.e. to disconnect all users in the list. It is "black" by default.
+    </UL>
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp Why some files icons are not displayed in history?</h5>
+  <UL>
+    The file is likely to have been deleted or removed.
+  </UL>
+
+  <h5><IMG SRC="Ball.jpg">&nbsp Why sometimes FWatcher does not show that someone has copied a file from my computer?</h5>
+  <UL>
+    The request for the open shares from Windows is periodical, it happens according to  the set period of time.
+    If a file is small and user has copied it very quickly, FWatcher may not spot it.
+    We'll try to fix this problem in future. Now you may reduce the refresh interval, make it an every-second check for example.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp How does the open files list request influence the CPU load?</h5>
+  <UL>
+    It almost does not.
+    We tested FWatcher on the simultaneous opening of 1000 files (a special software was written for this operation).
+    We used an every-second refresh. On a rather slow CPU (Celeron 333) under Windows 2000
+    the CPU load was not more than 5% and FWatcher did not hang up.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp Why the computer IP address is not always identified?	</h5>
+  <UL>
+    Sessions list is requested from Windows by the standard functions.
+    Unfortunately, they retrieve only computer names, not IP addresses.
+    FWatcher attempts to retrieve the IP address by the name. It usually succeeds, if your network is properly configured.
+    But there are times, when a user has accessed your computer from the NetWare network and there are no IP addresses in a NetWare network, so it can not be retrieved.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp Why such strange Windows versions are shown at some users like "Windows 5 build 2226"?</h5>
+  <UL>
+    This is what Windows reports. You may access the standard Windows session manager and make sure.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp I have a Windows error message on launching FWatcher, it says I don't have enough eights to use them. What rights do I need?</h5>
+  <UL>
+    A quotation from Windows NT,2000,XP documentation:
+    "Only members of the Administrators or Account Operators local group can successfully execute this functions".
+    Windows 95,98,ME don't have the division of rights, therefore this problem is none of their concern.
+  </UL>
+ 
+</BODY>
+</HTML>

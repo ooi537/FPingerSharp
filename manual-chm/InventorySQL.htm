@@ -1,0 +1,121 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+
+<h2>Export to SQL-file</h2><HR>
+ 
+FPinger allows you to export the information into any database for its further free analysis: there is a lot of software, which allows you to analyze the information, basing on the database information, create various reports, display the results on the Web pages etc.
+
+FPinger allows you to export the information into the SQL-file, which may later be executed in  your database, and the inventory database may be retrieved.
+
+<h5>To call in the "Export to SQL-file" dialog window, select "File|Export to|SQL-file...".</h5>
+
+An "Export to SQL-file" dialog window will appear, where the following options are available:
+<BR><BR>
+<TABLE WIDTH=100%>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT>SQL-file</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    A file, into which the export will be done.
+    </P><BR><BR>
+    </TD>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT>Edit template file</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    View/edit the <a href="Templates.htm">Export to SQL-file template file</a>.
+    In the template file there are commands for creating tables, in which the inventory data will be stored. 
+    You may edit the column types, add references, indexes etc.
+    We did not add these parameters, because some databases do not support them (for instance, MySQL abilities are rather limited.
+    You may learn the inventory database structure by the contents of this file.
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT>Date/time format: like in Windows</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Use the standard time format for the SQL file generation.
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT>Data/time format: custom</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Use custom time format for the SQL file generation.
+    For example, MySQL requires entering time in the database in the "year-month-day hour:minute:second" format.
+    The "yyyy-mm-dd hh-mm-ss" format corresponds to it.
+    All the specifiers are listed in the table below. Case is ignored in format,  excepting the "am/pm" and "a/p" specifiers.
+    <BR><BR>
+    <TABLE WIDTH=100%>
+    <TR><TH nowrap>Specifier</TH><TH>Commentary</TH></TR>
+    <TR><TD nowrap>c</TD><TD>Displays the date in the short format and the time in long format</TD></TR>
+    <TR><TD nowrap>d</TD><TD>Displays the day without pceceding zero (1-31)</TD></TR>
+    <TR><TD nowrap>dd</TD><TD>Displays the day with preceding zero (01-31)</TD></TR>
+    <TR><TD nowrap>ddd</TD><TD>Displays the week day in the short format (Mon-Sun)</TD></TR>
+    <TR><TD nowrap>dddd</TD><TD>Displays the week day in the full format (Monday-Sunday)</TD></TR>
+    <TR><TD nowrap>ddddd</TD><TD>Displays the date in the short format</TD></TR>
+    <TR><TD nowrap>dddddd</TD><TD>Displays the date in the full format</TD></TR>
+    <TR><TD nowrap>m</TD>
+      <TD>Displays the month nuber without the preceding zero (1-31). 
+        If m is set after h or hh, then minutes are displayed, not months.
+      </TD></TR>
+    <TR><TD nowrap>mm</TD>
+      <TD>Displays the month nuber with the preceding zero (01-31). 
+        If mm is set after h or hh, then minutes are displayed, not months.
+      </TD></TR>
+    <TR><TD nowrap>mmm</TD><TD>Displays the abbreviated month name (Dec-Jan).</TD></TR>
+    <TR><TD nowrap>mmmm</TD><TD>Displays the full month name (December-January).</TD></TR>
+    <TR><TD nowrap>yy</TD><TD>Displays last two digits in the year field (00-99).</TD></TR>
+    <TR><TD nowrap>yyyy</TD><TD>Displays the year (0000-9999).</TD></TR>
+    <TR><TD nowrap>h</TD><TD>Displays the clock without the preceding zero (0-23).</TD></TR>
+    <TR><TD nowrap>hh</TD><TD>Displays the clock with the preceding zero (00-23).</TD></TR>
+    <TR><TD nowrap>n</TD><TD>Displays minutes without the preceding zero(0-59).</TD></TR>
+    <TR><TD nowrap>nn</TD><TD>Displays minutes with the preceding zero (00-59).</TD></TR>
+    <TR><TD nowrap>s</TD><TD>Displays seconds without the preceding zero (0-59).</TD></TR>
+    <TR><TD nowrap>ss</TD><TD>Displays seconds with the preceding zero (00-59).</TD></TR>
+    <TR><TD nowrap>z</TD><TD>Displays milliseconds without the preceding zero (0-999).</TD></TR>
+    <TR><TD nowrap>zzz</TD><TD>Displays milliseconds with the preceding zero (000-999).</TD></TR>
+    <TR><TD nowrap>t</TD><TD>Displays time in the abbreviated format.</TD></TR>
+    <TR><TD nowrap>tt</TD><TD>Displays time in the full format.</TD></TR>
+    <TR><TD nowrap>am/pm</TD><TD>Use the 12-hour mode for h and hh displaying, and display 'am' to denote time before noon and 'pm' to denote time after noon.
+    The am/pm specifier can use lower, upper, or mixed case, and the result is displayed accordingly.
+    </TD></TR>
+    <TR><TD nowrap>a/p</TD><TD>Use the 12-hour mode for h and hh displaying, and display 'am' to denote time before noon and 'pm' to denote time after noon.
+    The am/pm specifier can use lower, upper, or mixed case, and the result is displayed accordingly.
+    </TD></TR>
+    <TR><TD nowrap>ampm</TD><TD>Use the 12-hour  mode for h and hh displaying and display time before and after noon according to Windows settings.
+    The am/pm specifier can use lower, upper, or mixed case, and the result is displayed accordingly.
+    </TD></TR>
+    <TR><TD nowrap>/</TD><TD>Displays the date separator, specified in Windows settings.</TD></TR>
+    <TR><TD nowrap>:</TD><TD>Displays the time separator, specified in Windows settings.</TD></TR>
+    <TR><TD nowrap>'xx'/"xx"</TD><TD>Symbols in inverted commas or double quotes are displayed 'as is' and do not influence the format process. Exceptions are inverted commas in the beginning or at the end of the text, which means that the result should be quoted.</TD></TR>
+    </TABLE>
+    
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT>Command separator: semicolon</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Use semicolon as the SQL command separator.
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT>Command separator: custom</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Use custom SQL command separator. 
+    The custom SQL command separator will begin with a new line.
+    All semicolons in the template file will be replaced with the custom separator automatically.
+    </P><BR><BR>
+    </TD>
+ 
+</TABLE>
+<BR>
+Specify the required parameters and click 'OK' to create the SQL file, or 'Cancel' to abort the operation.
+
+</BODY>
+</HTML>

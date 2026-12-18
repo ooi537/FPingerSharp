@@ -1,0 +1,56 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+ <h2>General Options</h2><HR>
+
+<h5>To configure FWatcher general options, select "General" item in FWatcher options dialog.</h5>
+Following options are available in the appeared dialog window:
+<br><br>
+
+<strong>
+
+<TABLE WIDTH=100%>
+
+ <TR><TH COLSPAN=2 ALIGN=LEFT>Refresh rate</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   Refresh rate sets the interval between two connection list refreshes.
+   If you don't want to miss the connection, set a small refresh rate.
+   FWatcher will use more CPU time in this case(not much however).
+   If you don't want an every-second check, set a larger refresh rate interval, this will free up your CPU.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT>Number of connections to remember</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   "Number of connections to remember" set the maximum number of connections to be remembered in the history list.
+   This parameter was implied, because history grows larger and larger and its refresh rate increases correspondingly.
+   Old connections will be automatically deleted from the list.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT>Number of files in each connection to remember</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   "Number of files in each connection to remember"
+   set the maximum number of files in each connection to be remembered in the history list.
+   This parameter was implied, because history grows larger and larger
+   and its refresh rate and save time increase correspondingly.
+   Old connections will be automatically deleted from the list.
+  </P><BR><BR>
+ </TD>
+
+ <TR><TH COLSPAN=2 ALIGN=LEFT>Remember only connections with opened files</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   When checked, FWatcher will remember only connections with opened files
+   and skip connections where user opened only folders.
+  </P><BR><BR>
+ </TD>
+ 
+</TABLE>
+</BODY>
+</HTML>

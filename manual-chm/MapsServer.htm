@@ -1,0 +1,94 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+  <meta http-equiv=Content-Type content="text/html; charset=windows-1251">  
+</HEAD>
+<BODY>
+ <h2>Maps Server</h2><HR>
+
+<h5>Maps Server allows users automatically update the maps,
+and administrators may synchronically edit them.</h5>
+<p>
+Only the maps, presented in the Maps directory (in the program folder) and presented on the maps server take part in this process.
+</p><p>
+If the map is presented in the Maps directory and is not presented on the Maps Server, it is considered to be your personal map and no error messages will appear.
+</p><p>
+If you don't want your map to be updated, save it to a different directory.
+</p>
+<br><br>
+
+<h5>There are two ways of updating the map:</h5>
+
+<UL>
+<LI><h5>Common network directory update.</h5>
+   <p>
+   It is recommended for the networks with the network neighbourhood.
+   </p><p>
+   Installation process:
+   </p>
+   <ul>
+   <li>Configure the access to the directory on the server.
+   <li>Alow reading data from this directory to all users, who will update their maps from this directory.
+   <li>Copy the maps into the directory.
+   <li>Launch FPinger on the client's computer.
+   <li>Enable "File|Options|Maps|Update maps on their opening" option.
+   <li>Define the location of the created directory on the server, from which the new map will be copied.
+       <br><br>
+   </ul>
+   
+<li><h5>FTP directory update.</h5>
+   <p>
+   It is recommended for the networks without the network neighbourhood.
+   </p><p>
+   Installation process:
+   </p>
+   <ul>
+   <li>Create a new directory on the server.
+   <li>Copy the maps to it.
+   <li>Install an FTP server on the server.
+   <li>Add a new FTP user with the read rights, setting this directory as a home directory.
+   <li>Launch FPinger on the client's computer.
+   <li>Enable "File|Options|Maps|Update maps on their opening" option.
+   <li>Specify the FTP server address in the Internet format there:<br>
+       <b>ftp://user:password@server</b><br>
+       If the password is not specified, you may not define it, for example:<br>
+       <b>ftp://user@server</b><br>
+       or: 
+       <b>ftp://server</b> (for the anonymous access).<br>
+       Sub-directory is specified after the host name with '/', for example:<br>
+       <b>ftp://user:password@host/../folder1/folder</b>
+   </ul>    
+</ul>
+
+<p>   
+After that, on each map opening from the Maps directory, a new version of the map will be looked for on the server.
+File creation dates are checked first, that is why it is rather a quick procedure.
+</p>
+<p>
+In case the maps are different, after an appropriate confirmation, the current map will be updated and re-opened.
+</p>
+<br><br>
+
+<h5>For a synchronous map editing, same two abilities are provided.</h5>
+<ul>
+<li>The instaallation process is the same as described above, but the users that will edit the maps must have write rights for the specified directory.
+<li>That is why one can update maps from the shared directory, and edit the maps through FTP, configured to the same directory.
+<li>It is recommended not to specify username and password for map editing, otherwise they will be requested each time. 
+</ul>    
+<br>
+
+<h5>When using the maps server, the Edit mode (View|Switch to Edit Mode) menu item, plays the main role:</h5>
+<ul>
+<li>Before switching to the edit mode, it is checked, whether your map is obsolete or not.
+<li>On entering the Edit Mode, a map on the server is locked for editing,
+    and if someone else tries to edit the map at the moment, he'll receive the message, that someone else is doing it right now with the computer ip of the editor (to know, whom to hurry up).
+<li>On saving the map, it is saved to the server directory.
+<li>On leaving the Edit Mode, map lock is removed from the map on the server.
+<li>One can't save or edit the map, if the Edit Mode is not enabled.
+<li>If the connection to server is lost, while editing the map, map lock will be automatically removed by means of the operation system.
+</ul>
+<p>
+Concerning all the things stated, a complete map editing synchronization is achieved, i.e. you may easily edit the map, being sure that you will not interfere someone's changes, the map will be saved on the server and automatically updated on the other users' computers!
+</p>
+
+</HTML>

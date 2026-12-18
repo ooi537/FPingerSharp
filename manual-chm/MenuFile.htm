@@ -1,0 +1,170 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+ <h2>Menu: File</h2><HR>
+
+<h5>The "File" menu contains the following items:</h5>
+<ul>
+<li><a href="#Wizard"><strong>Wizard</strong></a></li>
+<li><a href="#New"><strong>New</strong></a></li>
+<li><a href="#Open"><strong>Open</strong></a></li>
+<li><a href="#ReOpen"><strong>Reopen</strong></a></li>
+<li><a href="#Update"><strong>Update</strong></a></li>
+<li><a href="#Save"><strong>Save</strong></a></li>
+<li><a href="#SaveAs"><strong>Save as</strong></a></li>
+<li><a href="#Close"><strong>Close</strong></a></li>
+<li><a href="#CloseAll"><strong>Close All</strong></a></li>
+<li><a href="#Export"><strong>Save as Image</strong></a></li>
+<li><a href="#Print"><strong>Print</strong></a></li>
+<li><a href="#Lock"><strong>Lock / Unlock</strong></a></li>
+<li><a href="#CreateSetup"><strong>Create Setup</strong></a></li>
+<li><a href="#Options"><strong>Options</strong></a></li>
+<li><a href="#Exit"><strong>Exit</strong></a></li>
+</ul>
+
+<TABLE width=100%>
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Wizard"></a>Wizard</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Create the initial map.
+      See <a href="Wizard.htm">Wizard</a> chapter for more information.
+    </P><BR><BR>
+    </TD>
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="New"></a>New</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Create a new map.
+    </P><BR><BR>
+    </TD>
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Open"></a>Open</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Open the existing map.<br><br>
+    You may launch FPinger with the specified map, specifying it as the parameter. For example::<br>
+    <b>fpinger.exe mymap.map</b><br>
+    <b>fpinger.exe c:\maps\mymap.map</b><br><br>
+    It is not necessary to specify the "map" extension. For example:<br>
+    <b>fpinger.exe mymap</b><br><br>
+    You may also open the map by dragging and dropping it on:
+    <UL>
+    <li>The main FPinger window;
+	<li>The main FPinger file (FPinger.exe);
+	<li>The FPinger shortcut.
+	</UL>
+	Use Backspace key to return to the previous map.
+    </P><BR>
+    </TD>
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="ReOpen"></a>Reopen</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Reopen a recently used map.<br>
+    A list of recently used maps is saved in the "Reopen" menu item.
+    This item is unavailable, if no maps were opened recently.<br><br>
+    To reopen a map:<br><br>
+    1. Select "File|Reopen";<br>
+    2. Select the map you want to reopen.
+    <br><br>
+    Use backspace key to return to the previous map.
+    </P><BR>
+    </TD>
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Update">Update</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Update current map from <a href="MapsServer.htm">Maps Server</a>.
+    This item is not available, if a map server is not configured.
+    </P><BR><BR>
+    </TD>
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Save">Save</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Save the map.<BR><BR>
+    </P><BR><BR>
+    </TD>
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="SaveAs">Save as</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Save the map to the new file.
+    </P><BR><BR>
+    </TD>
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Close">Close</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Close current map. On closing the last map, a blank new map is automatically opened for editing.
+    </P><BR><BR>
+    </TD>
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="CloseAll">Close All</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Close all maps and create new empty map for editing.
+    </P><BR><BR>
+    </TD>
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Export">Export</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Save the map as the graphical file.<BR><BR>
+    Two graphical formats are supported: <BR>
+    <UL>
+    <LI>Windows Bitmap Files (BMP);
+    <LI>CompuServe Graphics Interchange (GIF).
+    </UL>
+    </P>
+    </TD>
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Print">Print</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Print the map.<BR><BR>
+    </TD>
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Lock">Lock/Unlock</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Lock/Unlock the application.<BR><BR>
+    You may lock the application to prevent other users from making any changes.<BR>
+    There are three types of locking: 
+    <UL>
+    <LI>Lock the whole application;
+    <LI>Lock changes only;
+    <LI>Lock moving the objects on map only.
+    </UL>
+    After locking this item is replaced with the "Unlock" menu item, to unlock the application.<BR><BR>
+    Note: if you forgot your password, close the application and delete the "Lock=1" line in the FPinger.ini file.
+    </TD>    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="CreateSetup">Create Setup</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Create the Friendly Pinger distributive (like FPinger3.exe) with your maps and settings.<BR>
+    You may then distribute it among the users of your network.<BR><BR>
+    You may create "Friendly Pinger" or "Friendly Pinger Lite" distributive.<BR>
+    Friendly Pinger Lite - is a freeware lite version of Friendly Pinger, in which the following options are available:
+    <UL>
+    <LI>Maps creation and modification;
+    <LI>Export to GIF-file;
+    <LI>TraceRoute;
+    <LI>Some notification features: journal; e-mail and execute;
+    <!--%INVENTORY_BEGIN%-->
+    <LI>Inventory view (collecting according to "inventory.ini" file options is only available).
+    <!--%INVENTORY_END%-->
+    </UL>
+    You may specify, which configuration files you would like to include in your distributive.
+    <!--%INVENTORY_BEGIN%-->
+    You may, for example, configure inventory to collect information to your computer, create the distributive, including the inventory.ini file in it, distribute it among the users of your network, and after all this you will receive software and hardware information of your network to carry out the inventorization operations.
+    <!--%INVENTORY_END%-->
+    </TD>    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Options">Options</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    <a href="Options.htm">Configure</a> the program.
+    </P><BR><BR>
+    </TD>    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Exit">Exit</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Close the application.
+    <br><br>
+    FPinger may also be closed by right-clicking the tray icon and selecting "Exit".
+    </P><BR><BR>
+    </TD>
+</TABLE>
+</BODY>
+</HTML>

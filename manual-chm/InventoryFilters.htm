@@ -1,0 +1,40 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+ <h2>History filters</h2><HR>
+ 
+FPinger keeps track of changes for each computer in the Inventory and allows to notify about the last changes through e-mail.
+ 
+History filters allow you, to specify, what should FPinger notify you about.
+FPinger reports about all changes by default.
+
+<h5>To call in the history filter dialog window select "Options|History Filters...".</h5>
+
+A "History filters" dialog window will appear.
+
+In the upper part of this window, you may specify, what events should filters be used for:
+
+<UL>
+<LI> For history storing (not to keep the unnecessary information on the disk);
+<LI> For history displaying (in the Inventory window in the "History" tab);
+<LI> For e-mail notification (FPinger will notify only about events, included in the filter);
+<LI> For export into SQL-file (only events included in the filters will be exported);
+<LI> For export into text file (only events included in the filters will be exported).
+</UL>
+
+In the central part of the window is a tabset with the following tabs:
+
+<UL>
+<LI> <b>General</b> - a list of events to be displayed in the history. The events to be displayed are marked with the ticks. If you don't want FPinger to notify you about the user's name change, for instance, remove the tick from the "User name" element. 
+<LI> <b>Software</b> - software history setup. Here you may disable notification about the software list change, installed on the user's computer, or configure it so to report about installations/uninstallations or <a href="InventorySW">undesirable software</a> only.
+<LI> <b>Hardware names</b> - here you may indicate the hardware, of which changes it is not necessary to report.
+Such hardware is usually Flash USB drives and similar devices, which are dynamically connected and disconnected, because there is no sense reporting of such devices constantly. 
+It is much easier adding to this list from the hardware list, by right-clicking on the device and selecting "Add to history filters".
+</UL>
+
+<i>Note: after configuring the filters, don't forget to mention, when these filters should be applied (in the upper part of this window).</i>
+
+</BODY>
+</HTML>

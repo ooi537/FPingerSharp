@@ -1,0 +1,24 @@
+# Build output
+release/
+package/
+*.zip
+
+# IDE
+.vs/
+*.user
+*.suo
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Logs
+selftest-progress.txt
+selftest-result.txt
+ui-smoke-result.txt
+startup-error.txt
+modern-preview.png
+package-result.txt
+
+# Temp
+*.tmp

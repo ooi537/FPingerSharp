@@ -1,0 +1,48 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+
+<h2>Scheduler</h2><HR>
+ 
+FPinger allows automatically exporting into database.
+
+<h5>Choose "File|Export|Scheduler..." to configure scheduler.</h5>
+
+A "Scheduler" dialog window will appear, in which the following options are available:
+<BR><BR>
+<TABLE WIDTH=100%>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT>Update Web site as new information becomes available</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+     FPinger allows to export inventorization data to your Web site ("<b>File | Export | Web site...</b>").
+     <BR><BR>
+     Use this option to automate this operation.
+     <BR><BR>
+     You must export to your Web site at least one time manually, 
+     to specify the export directory and create initial files. 
+     In future, FPinger will update only files that require updating.
+     E.g. if a new information about computer "COMPUTER" is received, only "COMPUTER.htm" file will be updated.
+     If this computer was not specified in inventorization, 
+     then "Computers.htm" file will be updated, which contains a list of all the computers.
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT>Export into database through ADO daily.</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+     FPinger allows <a href="InventoryADO.htm">exporting into database through ADO</a>.
+     <BR><BR>
+     To automate this operation, use this option.
+     <BR><BR>
+     You must at least once export into database manually to specify all parameters, required to export.
+     Later on, exporting into database will be fulfilled daily.
+    </P><BR><BR>
+    </TD>
+    
+</TABLE>
+
+</BODY>
+</HTML>

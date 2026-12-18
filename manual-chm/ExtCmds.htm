@@ -1,0 +1,147 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+ <h2>External commands</h2><HR>
+ 
+You may add external commands (such as Ping.exe, Radmin.exe) to the device context menu.
+
+To execute an external command, right-click the device and select the required command.
+<br><br>
+You may assign double-click to the first external command execution ("<b>File|Options|Mouse</b>") .
+But if there are no external commands assigned to the device, its configuration dialog window will appear.
+<br><br>
+It is allowed to launch external commands for all selected devices simultaneously.
+<br><br>
+
+Select "<b>File|Options|Commands</b>" in the main program window to configure an external command.
+
+<H5>Following elements are available in the appeared dialog window:</h5>
+  
+<ul>
+<li><a href="#Add"><strong>Add</strong></a></li>
+<li><a href="#Copy"><strong>Copy</strong></a></li>
+<li><a href="#Del"><strong>Delete</strong></a></li>
+<li><a href="#Edit"><strong>Edit</strong></a></li>
+<li><a href="#Up"><strong>Up</strong></a></li>
+<li><a href="#Down"><strong>Down</strong></a></li>
+<li><a href="#Menu"><strong>Display all external commands in separate menu</strong></a></li>
+</ul>
+  
+<TABLE width=100%>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Add"></a>Add</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Add a new external command.
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Copy"></a>Copy</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Add a copy of a selected external command.
+    </P><BR><BR>
+    </TD>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Del"></a>Delete</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Delete an external command.
+    </P><BR><BR>
+    </TD>
+ 
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Edit"></a>Edit</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Change the selected command's options.<br>
+      After selecting this item an external command configuration dialog window will appear (see its description below).
+    </P><BR><BR>
+    </TD>
+ 
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Up"></a>Up</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Move up a selected external command in the list.
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Down"></a>Down</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Move down a selected external command in the list.
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Menu"></a>Display all external commands in separate menu</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Specifies a way the external command will be displayed in the device context menu.
+      Either they are all displayed in the beginning of the context menu,
+      or a separate sub-menu in the devices context menu will be added.
+    </P><BR><BR>
+    </TD>
+ 
+</TABLE>
+
+<H5>Following elements are available in the external command configuration dialog window:</h5>
+  
+<ul>
+<li><a href="#Comment"><strong>Comment</strong></a></li>
+<li><a href="#Application"><strong>Application</strong></a></li>
+<li><a href="#Parameters"><strong>Parameters</strong></a></li>
+<li><a href="#Assign"><strong>Assign to devices</strong></a></li>
+</ul>
+
+<TABLE width=100%>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Comment"></a>Comment</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    An external command commentary, displayed in the device context menu.
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Application"></a>Application</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Application, associated with an external command.
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Parameters"></a>Parameters</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Parameters, added to an external command.
+    You may use the following keys: %Address, %IP, %Name, for the address, IP address or the device name substitution.
+    <br><br>
+    Random keys are allowed. 
+    Their values will be requested before an external command's launch.
+    To realize NetSend, for example, add a following external command:<br>
+    <b>Application: "net.exe";<br>
+    Parameters: "send %Address %Text". </b><br>
+    %Text will be requested beforehand.
+    <br><br>
+    To enter a password use the <b>%Password</b> key. It allows the secret text input.
+    If several different passwords are required, use the keys beginning with %Password,
+    e.g. %Password1, %Password2 etc. 
+    <br><br>
+    We recommend you to install Windows Resource Kit, it contains a lot of useful commands for the remote computer administration, for example remote reboot, remote application launch etc.
+    These may be successfully launched from FPinger.
+    </P><BR><BR>
+    </TD>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Assign"></a>Assign to devices</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+    Types of devices in which context menus the current external command will be available.
+    There are "Select all" and "Remove all" men items in this list's context menu.
+    On hovering the mouse over a device type in the list, its description will appear.
+    </P><BR><BR>
+    </TD>
+
+</TABLE>
+
+</BODY>
+</HTML>

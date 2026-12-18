@@ -1,0 +1,71 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+ <h2>Reports</h2><HR>
+
+<h5>FWatcher allows connection reports generation.</h5>
+In order to generate a report, right-click the connection and select "Generate Report".
+
+<h5>To configure FWatcher reports generation, select "General" item in FWatcher options dialog.</h5>
+Following options are available in the appeared dialog window:
+<br><br>
+
+<strong>
+
+<TABLE WIDTH=100%>
+
+ <TR><TH COLSPAN=2 ALIGN=LEFT>Open in Microsoft Word</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   If this option is enabled, it would be possible to view the generated reports in Microsoft Word.
+  </P><BR><BR>
+ </TD> 
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT>Open in Internet browser</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   If this option is enabled, it would be possible to view the generated reports in your Internet browser, installed as a default one.
+  </P><BR><BR>
+ </TD>  
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT>Edit report template-file</TH>
+ <TR><TH WIDTH=20></TH><TD>
+  <p align="JUSTIFY">
+   Open the report file for viewing or making some changes.
+   <br><br>
+   FWatcher allows you changing the reports style to your taste.
+   To do this, you must make some changes in your 'FWatcher.htm' file in the 'Templates' folder.
+   You may do it in any html or text editor.
+   <br><br>
+   This file must contain the section which sets each cell format.
+   This section must be defined with the following keys: 
+   <br><br>
+   &lt;!--ITEM_BEGIN--&gt; <br>
+   &lt;!--ITEM_END--&gt; 
+   <br><br>
+   Information input position is defined by the following keys:
+   <br><br>
+   <table>
+   <tr><th>%DATE%</th><td>Report creation date</th></tr>
+   <tr><th>%LOCAL_COMPUTER_NAME%&nbsp;</th><td>Name of the computer watched upon</td></tr>
+   <tr><th>%LOCAL_IP_ADDRESS%</th><td>IP address of the computer watched upon</td></tr>
+   <tr><th>%COMPUTER_NAME%</th><td>Name of the computer, established the selected connection</td></tr>
+   <tr><th>%IP_ADDRESS%</th><td>IP address of the computer, established the selected connection</td></tr>
+   <tr><th>%USER_NAME%</th><td>Name of the user, established the selected connection</td></tr>
+   <tr><th>%OS%</th><td>Operation system, which established the selected connection</td></tr>
+   <tr><th>%SHARE%</th><td>Name of the common share</td></tr>
+   <tr><th>%FILE%</th><td>Opened file</td></tr>
+   <tr><th>%TIME%</th><td>Time of the connection establishment</td></tr>
+   <tr><th>%RIGHTS%</th><td>System rights, using which the file was opened</td></tr>
+   </table>
+   <br><br>
+   See template file as an example.
+  </P><BR><BR>
+ </TD>  
+ 
+ 
+</TABLE>
+</BODY>
+</HTML>

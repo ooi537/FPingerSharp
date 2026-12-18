@@ -1,0 +1,54 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+
+<h2>Domain script - troubleshooting</h2><HR>
+ 
+If you have configured collecting your inventory information through the domain script, but the information from some (or all) computers is not received, then the following instructions might help you. 
+<br><br>
+The list is arranged in order of the problem simplicity and the frequency of problem occurance.
+It is recommended to read all the advice, you may at once recognize the one you need.
+
+<UL>
+<LI>Check if the following box is checked:
+    "Options|Configure|Server|Receive information...".
+    <br><br>
+<LI>Check that no FireWall blocks data send and receiving.
+    FireWall may be installed on a client's computer as a service.
+    <br><br>
+<LI>Try collecting inventory information without any parameters <a href="Collect.htm">-Desktop</a> <a href="Collect.htm">-StartMenu</a>. 
+    Software information from the Desktop and the Start menu may take several seconds.
+    <br><br>
+<LI>Check the server address in the Collect.exe parameters. 
+    If you specified the DNS name, then it is possible, that a wrong DNS server is specified at the client's computer, and the address is not recognized.
+    This may easily be checked by launching the following command at the client's computer: "Ping.exe&nbsp;server_address".
+    You will also check the client's connection to the server by doing this.
+    <br><br>
+<LI>Try launching the collect command on the remote computer manually and see, what it reports.
+    <br><br>
+<LI>"Enter domain" option must be set on the users' computers: 
+    "Computer Properties|Network Indentification|Properties|Member of domain".
+    <br><br>
+<LI>User must enter the system as a domain user.
+    <br><br>
+<LI>The script must be specified in each user's profile. 
+    Just placing a script to the right place is only enough for the servers.
+    <br><br>
+<LI>The *.bat extension is necessary in order a script would work on Windows 9x/ME,
+    because they don't recognize cmd files.
+    <br><br>
+<LI>It is usually first necessary to connect a network drive, where the Collect.exe is located,
+    and launch it from it. The command will be something like this:
+    <br><br>
+    Net.exe use z: \\server\share ...<br>
+    z:\collect.exe -s:server_address<br>
+    Net.exe use z: /delete
+    <br><br>
+    This is usually required for Windows 9x/ME.
+</UL>
+
+
+</BODY>
+</HTML>

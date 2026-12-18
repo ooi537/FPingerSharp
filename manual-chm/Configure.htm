@@ -1,0 +1,111 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+<h2>Device configuration</h2><HR>
+
+To configure the selected objects, right-click them and click "Configure".  
+You may assign double-click to this operation.
+<br><br>
+You may call in the configuraqtion dialogue window for a selected object by hitting the F2 key.
+
+<H5>In the appeared dialog window, you may change the following parameters:</h5>
+  
+<ul>
+<li><a href="#Name"><strong>Name</strong></a></li>
+<li><a href="#Description"><strong>Text in hint</strong></a></li>
+<li><a href="#Image"><strong>Image in hint</strong></a></li>
+<li><a href="#Type"><strong>Type</strong></a></li>
+<li><a href="#Address"><strong>Address</strong></a></li>
+<li><a href="#Additional"><strong>Additional Addresses</strong></a></li>
+<li><a href="#MapFile"><strong>Map File</strong></a></li>
+<li><a href="#Bind"><strong>Bind to other devices</strong></a></li>
+</ul>
+  
+<TABLE WIDTH=100%>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Name"></a>Name</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Device name, displayed under the device icon.
+      It is allowed to enter several names line by line. 
+      You can use %Address key to display address of the device instead of it's name.
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Description"></a>Text in hint</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Device description, displayed on hovering the cursor over the device's icon.<br>
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Image"></a>Image in hint</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Image, associated with the device, displayed on hovering the cursor over the device's icon. <Br>
+    </P><BR><BR>
+    </TD>
+ 
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Type"></a>Address</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Device type<br>
+      Device types are registered in the general program options ("<b>File|Options|Devices</b>").
+      They show, in which way to display these or those devices on the map, 
+      they also set the device polling mode, etc.
+    </P><BR><BR>
+    </TD>
+  
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Address"></a>Address</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Device <a href="Addresses.htm">address</a><br>
+      Device address is used for pinging and the execution of the external commands.
+      You may specify IP address or a DNS-name as a device address.
+      <br><br> 
+      You may specify the address only if the <a href="ConfigureType.htm#PollingMode">polling mode</a> for the current device type is set to "Ping" or "Always on".
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Additional"></a>Additional addresses</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      You may specify additional <a href="Addresses.htm">addresses</a> for a device.<br>
+      They will be pinged and displayed on the map as small circles.<br>
+      If an additional address is pinged, it is displayed as a green circle, otherwise, red one.<br>
+      The address will be displayed on hovering the cursor over the circle.<br>
+      In the "Device configuration" window you may move circles to the required positions.<br>
+      Additional addresses usually show that there are several ethernet adapters in the server.
+      They are often used with <a href="Trace.htm">TraceRoute</a>.
+      <br><br>
+      <a href="Trace.htm">TraceRoute</a> menu item in the additional addresses' context menu is available.
+      <br><br> 
+      You may specify additional addresses only if the <a href="ConfigureType.htm#PollingMode">polling mode</a> 
+      for the current device type is set to "Ping" or "Always on".
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="MapFile"></a>Map file</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      A file with the map, opened on double-clicking the device.
+      <br><br> 
+      You may assign a map to the device, only if the "<a href="ConfigureType.htm#Options">Open another map</a>" parameter is set for the current device type.
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Bind"></a>Bind to other devices</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Bind the device to the other devices - if one of the bound devices is actively, this device will also be displayed as a pinged one.<BR>
+      To bind a device, a hub to the computers. for example, select the hub on the map, hold the ALT key and click the devices you want to bind to or unbind from the hub.<BR>
+      Devices, bound to the current device are shown in the red rectangulars.
+      <br><br> 
+    </P><BR><BR>
+    </TD>
+ 
+</TABLE>
+</BODY>
+</HTML>

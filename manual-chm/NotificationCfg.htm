@@ -1,0 +1,150 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+<h2>Notification Options</h2><HR>
+
+<h5>To change the Notification parameters, select the "Notification options" item in the "Notification" menu.</h5>
+
+<TABLE width=100% cols=2>
+
+ <TR><TH COLSPAN=2 ALIGN=LEFT>You may configure the following parameters in the appeared dialog window:</TH></TR>
+ <TR><TH WIDTH=38></TH><TD>
+
+  <UL> 
+  <LI><b>General:</b>
+  <UL>
+   <LI><a href="#Delete">Delete old events</a>
+   <LI><a href="#WebPage">Show events on my Web page</a>
+   <LI><a href="#HTMLFile">HTML-File</a>
+   <LI><a href="#HideMessage">Hide message after some seconds</a>
+  </UL> 
+  <BR>
+  <LI><b>Message:</b>
+  <UL>
+   <LI><a href="#Header">Header</a>
+   <LI><a href="#Body">Body</a>
+   <LI><a href="#WakesUp">Item: when wakes up</a>
+   <LI><a href="#GoesDown">Item: when goes down</a>
+  </UL>
+  
+ </TD></TR>
+ 
+</TABLE>
+
+<br><hr><br>
+ 
+<TABLE width=100%>
+
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Delete"></a>Delete old events</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   Delete events older than the specified number of days from the log-file.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="WebPage"></a>Show events on my Web page</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   Generate an HTML-file on your Web page after each event.
+  </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="report"></a><a name="HTMLFile"></a>HTML-file</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   HTML-file on your Web page for the report creation.
+   <BR><BR>
+   To change the report style, edit the template file "Events.htm", located in "Templates" folder.
+   
+   During report generation an event time display, server shutdown and wake up formats are required. 
+   They are assigned by the following functions in this file:
+   <br><br>
+   &lt;!--DATE_BEGIN--&gt; %DATE% &lt;!--DATE_END--&gt; <br>
+   &lt;!--WAKES_UP_BEGIN--&gt; %EVENT% &lt;!--WAKES_UP_END--&gt; <br>
+   &lt;!--GOES_DOWN_BEGIN--&gt; %EVENT% &lt;!--GOES_DOWN_END--&gt;
+   <br><br>
+   The position for whole information insertion is assigned by the key &lt;!--INSERT_HERE--&gt;
+   <br><br>
+   See template file as an example.
+   </P><BR><BR>
+ </TD>
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="HideMessage"></a>Hide message after some seconds</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+   Hide the notification text window after the specified number of seconds.
+  </P><BR><BR>
+ </TD>  
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Header"></a>Header</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+  The message header format on e-mail and text notification.
+  You may use the following keys to include the corresponding values:
+  <UL>
+  <LI><b>%Events</b> - first notification element;
+  <LI><b>%Time</b> - current date and time;
+  <LI><b>%Name</b> - the name of the first computer activated the notification;
+  <LI><b>%Address</b> - the address of the first computer activated the notification;.
+  <LI><b>%IP</b> - the IP address of the first computer activated the notification.
+  </UL>
+  To simplify including the keys, do the following: switch to the header editor, 
+  move the cursor to the place you want to insert a key to, and click the required button below.
+  </P>
+ </TD>  
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Body"></a>Body</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+  Body display format on e-mail notification.
+  You may use the following keys to include the corresponding values:
+  <UL>
+  <LI><b>%Events</b> - first notification element;
+  <LI><b>%Time</b> - current date and time;
+  <LI><b>%Name</b> - the name of the first computer activated the notification;
+  <LI><b>%Address</b> - the address of the first computer activated the notification;.
+  <LI><b>%IP</b> - the IP address of the first computer activated the notification.
+  </UL>
+  To simplify including the keys, do the following: switch to the header editor, 
+  move the cursor to the place you want to insert a key to, and click the required button below.
+  </P>
+ </TD>  
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="WakesUp"></a>Item: When wakes up</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+  String display format of the switched on computer on e-mail and text notification.
+ You may use the following keys to include the corresponding values:
+  <UL>
+  <LI><b>%Events</b> - first notification element;
+  <LI><b>%Time</b> - current date and time;
+  <LI><b>%Name</b> - the name of the first computer activated the notification;
+  <LI><b>%Address</b> - the address of the first computer activated the notification;.
+  <LI><b>%IP</b> - the IP address of the first computer activated the notification.
+  </UL>
+  To simplify including the keys, do the following: switch to the header editor, 
+  move the cursor to the place you want to insert a key to, and click the required button below.
+  </P>
+ </TD>  
+ 
+ <TR><TH COLSPAN=2 ALIGN=LEFT><a name="GoesDown"></a>Item: when goes down</TH>
+ <TR><TH WIDTH=30></TH><TD>
+  <p align="JUSTIFY">
+  String display format of the switched off computer on e-mail and text notification.
+  You may use the following keys to include the corresponding values:
+  <UL>
+  <LI><b>%Events</b> - first notification element;
+  <LI><b>%Time</b> - current date and time;
+  <LI><b>%Name</b> - the name of the first computer activated the notification;
+  <LI><b>%Address</b> - the address of the first computer activated the notification;.
+  <LI><b>%IP</b> - the IP address of the first computer activated the notification.
+  </UL>
+  To simplify including the keys, do the following: switch to the header editor, 
+  move the cursor to the place you want to insert a key to, and click the required button below.
+ </TD>  
+ 
+</TABLE>
+</BODY>
+</HTML>

@@ -1,0 +1,164 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+ <h2>FAQ about Inventory</h2><HR>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp How many licenses should I buy to collect the inventory over the whole network?</h5>  
+  <UL>
+    Usually only administrators and managers buy licenses.
+    Collect.exe and inventory process are free.
+  </UL>
+  
+  <h5><IMG SRC="Ball.jpg">&nbsp I opened the inventory window and saw that there is only information about my computer, shouldn't it be about all the computers on my network?</h5>
+  <UL>
+    In the Inventory window select "<b>Options|Collection...</b>" and follow step-by-step instructions. 
+    You will receive information on all the computers.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp I want my company logo to be present in the reports.</h5>
+  <UL>
+    Edit <a href="Templates.htm">template files</a> in the Templates folder.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp I export to database, but it failed to execute the created SQL-file on my database (unknown types of columns).</h5>
+  <UL>
+    Edit the <a href="Templates.htm">SQL.sql template file</a> in the Templates folder.
+    The file created by default is for Microsoft Access or MySQL.
+    For example you need to change DATETIME to DATE for Oracle.
+  </UL>
+
+  <h5><IMG SRC="Ball.jpg">&nbsp I want games to be displayed in red color in the installed software list, and to be notified through e-mail on installation of games only in our company,  not all the software installed.</h5>
+  <UL>
+    Right-click the game and select "Add to the list of Undesirable Software".
+    In "History Filters" select "Inform only about undesirable software" and select
+    "Use filters for e-mail notification".
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp FPinger constantly reports of installation/deistallation of the USB devices. They are uninstalled dynamically, you shouldn't report about them.</h5>
+  <UL>
+    Right-click them and select "Add to the history filters".
+    Don't forget to enable the "Use filters for history displaying" option in the filters settings.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp Why is the mode "Sort by Processor Speed" is not saved after the inventory restart?</h5>
+  <UL>
+    Then you'd have to retrieve the information on all computers on entering the inventory.
+    And now - they load if necessary, and a list of files with the .ini extension is shown in the list. This is much faster.
+    Besides, sorting is not required so often and you will not have to turn it off every time.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp There are parameters I don't need in the "Additional" tabset.</h5>
+  <UL>
+    Additional computer parameters and journals are configured in "<b>Options|Configure...|Additional Parameters</b>"
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp How can I define serial number for each computer and its devices, and how can I see them in the repots?</h5>
+  <UL>
+    Select "<b>Options|Configure...|Parameters...|Additional parameters|For computers</b>" in the Inventory window, delete everything from there and add everything that you need, a video card, monitor or keyboard serial number etc.
+    You may also include them in your report, to do it, edit the <a href="Templates.htm">Computer.htm template file</a> in the Templates folder.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp I added additional parameters to the computer but they are not displayed in the reports.</h5>
+  <UL>
+    See the previous point.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp There is only one computer report in FPinger. I need different ones, for administrator, accountant, storekeeper etc.</h5>
+  <UL>
+    There is a Computer.htm file in the Templates folder, copy it to the same folder under "For&nbsp;Administrator.htm" name and "For Administrator" report will appear in the report list.
+    Assign a specific format for each file and enjoy. You may send us your template file, if you don't mind, well include it to the distributive if we like it and will be very grateful to you.
+    See <a href="Templates.htm">Templates</a> chapter for more information.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp Username is sometimes not retrieved on Windows 9x.</h5>
+  <UL>
+    This is a Windows 95/98 error: if you request a username after logging in, Windows will respond, that the user has not logged in yet, until desktop appears.
+  We have foreseen this parameter to avoid this.
+  Be careful while using it.
+  If you collect inventory through the network domain script and it is configured in such a way that Windows must wait for its closure, then Collect.exe will wait until Windows boots up, and Windows will wait until Collect.exe finishes the inventory collect process, i.e. Windows will not boot up, until you terminate Collect.exe..
+    <BR><BR>
+    You may launch Collect.exe not from the network domain script, but from the Startup folder on each computer.
+    This problem will not occur in this case.
+    <BR><BR>
+    You may disable the name collection using the key <a href="Collect.htm">-UserName</a>.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp Why is so much information about HDDs collected on somecomputers?</h5>
+  <UL>
+    Use the key -CollectHDWithoutSerials:<BR>
+    Colect.exe -CollectHDWithoutSerials<BR>
+    In this case the information will be collected on those HDDs, which serial number was retrieved only..
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp Why the serial number of most CPUs is not retrieved?</h5>
+  <UL>
+    Only Pentium III CPUs allow this.
+    Other processors' serial number can not be retrieved by any software.
+    If you have Pentium III processor, and the serial number is still not retrieved,
+    check if this option is not disabled in BIOS.
+    Motherboard manufacturers usually disable this option,
+    so that Windows would not send the processor serial number to Microsoft.
+  </UL>
+  
+  <h5><IMG SRC="Ball.jpg">&nbsp Collect.exe, started from domain logon script, frightens the users with messages.
+    Is it possible to avoid it?</h5>
+  <UL>
+    After the registration, a hidden variant of Collect.exe is sent to users (by request),
+    which doesn't display anything during inventory collection and sending process.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp There are hieroglyphs in reports. What should I do?</h5>
+  <UL>
+    You may rally through your browser's settings and set the correct encoding.<br>
+    You may update your browser, this must be realized as an automatic function in its latest updates.<br>
+    And you may define the report encoding in your template files for report generation.<br>
+    <br>
+    Go to Templates folder in FPinger directory.<br>
+    You will see several files with .htm extension there.<br>
+    Each of them contains the following three lines in the beginning:<br>
+    <br>
+    &lt;HTML&gt;<br>
+    &lt;HEAD&gt;<br>
+    &lt;TITLE&gt;Friendly Pinger Report&lt;/TITLE&gt;<br>
+    <br>
+    You need to replace them with the following 5 lines (as an example there is choosen Latin America):<br>
+    <br>
+    &lt;HTML&gt;<br>
+    &lt;HEAD&gt;<br>
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1"&gt;<br>
+    &lt;meta http-equiv="Content-Language" content="pt-br"&gt;<br>
+    &lt;TITLE&gt;Friendly Pinger Report&lt;/TITLE&gt;<br>
+    <br>
+    Commentary:<br>
+    FPinger always uses Windows standard encoding.
+    Unfortunately it is different for each country and we can not include it in the reports template files, because in this case the users of other countries would ask to install new language in the Windows interface while viewing the reports.
+  </UL>
+
+  <h5><IMG SRC="Ball.jpg">&nbsp FPinger does not find all the programs installed on other users' computers.
+    Can you realize all disks scan?</h5>
+  <UL>
+    This operation may take several minutes, which is unacceptable,
+    that is why we have a more quick and fine solution.
+    See the "-StartMenu" and "-desktop" keys in the <a href="Collect.htm">Collect.exe</a> chapter for more information.
+  </UL>
+ 
+  <h5><IMG SRC="Ball.jpg">&nbsp Our serial numbers are stored in the text files on each computer,
+    can we collect them?</h5>
+  <UL>
+    Yes. FPinger allows collecting additional parameters from computers.
+    A file C:\Invenory.txt or C:\Invenory.ini must be present on these computers, it must be of the following format:
+    <br><br>
+    <UL>
+      Serial Number: 123<br>
+      Additional = John Smith's computer
+    </UL>
+    <br><br>
+ 
+    In the inventory settings, there must be additional parameters for the computer:
+    "<b>Options|Configure...|Additional parameters|For computers</b>".
+  </UL>
+ 
+</BODY>
+</HTML>

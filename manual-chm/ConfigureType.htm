@@ -1,0 +1,85 @@
+<HTML>
+<HEAD>
+  <link rel="stylesheet" type="text/css" href="Main.css">
+</HEAD>
+<BODY>
+ <h2>Device type</h2><HR>
+
+In order to configure the device type, right-click it and select "Configure Device Type".
+
+<H5>Following parameters are available in the appeared dialog window:</h5>
+  
+<ul>
+<li><a href="#Name"><strong>Name</strong></a></li>
+<li><a href="#PollingMode"><strong>Polling mode</strong></a></li>
+<li><a href="#Options"><strong>Options</strong></a></li>
+<li><a href="#MainImage"><strong>Main Image</strong></a></li>
+<li><a href="#PingImage"><strong>Ping Image</strong></a></li>
+<li><a href="#ExtCmd"><strong>External Command</strong></a></li>
+</ul>
+  
+<TABLE WIDTH=100%>
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Name"></a>Name</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Device type name.
+    </P><BR><BR>
+    </TD>
+ 
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="PollingMode"></a>Polling mode</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      There are three polling modes for the devices:
+      <UL>
+        <LI> Always on - The device will not be pinged and displayed on the map as a switched ON device.
+        <LI> Ping - The device will be pinged.
+        <LI> Bind - The device will be bound to the other devices and if any of them is on, it will be displayed as a switched ON device.
+      </UL>
+    </P><BR><BR>
+    </TD>
+ 
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="Options"></a>Options</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      <UL>
+        <LI> Show name on to the right - display device's name on the right.
+        <LI> Open another map by double click - open another map, specified to this device on double-click.
+        <LI> Participates in scanning -	shows, that the devices of this type participate in  <a href="Scan.htm">scanning</a>.
+      </UL>
+    </P><BR><BR>
+    </TD>
+ 
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="MainImage"></a>Main image</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Image, displayed if a device is not pinged.<br>
+      Most graphic formats are supported.<br>
+      If not a gif-file is specified, the transparency color is the color of the left bottommost pixel.
+      <BR><BR>
+      There are additional icons supported with the distributive of FPinger which may help you decrease the size of the map. See "Images.more\Preview.html".
+    </P><BR><BR>
+    </TD>
+    
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="PingImage"></a>Ping image</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    <p align="JUSTIFY">
+      Image, displayed, if a device is pinged.<br>
+      Most graphic formats are supported.<br>
+      If not a gif-file is specified, the transparency color is the color of the left bottommost pixel.
+      <BR><BR>
+      There are additional icons supported with the distributive of FPinger which may help you decrease the size of the map. See "Images.more\Preview.html".
+    </P><BR><BR>
+    </TD>  
+
+  <TR><TH COLSPAN=2 ALIGN=LEFT><a name="ExtCmd"></a>External command</TH>
+  <TR><TH WIDTH=30></TH><TD>
+    In program options (File|Options|Mouse) it is possible to assign double click on device to execution of first 
+    <a href="ExtCmds.htm">external command</a>. 
+    To override default external command for device type, you may use this option.
+    </P><BR><BR>
+    </TD>
+    
+</TABLE>
+</BODY>
+</HTML>
